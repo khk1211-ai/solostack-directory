@@ -1,0 +1,2620 @@
+{
+  "meta": {
+    "site_name": "SoloStack",
+    "tagline": "The AI & no-code stack for one-person businesses",
+    "description": "Independent comparisons of 24 AI and no-code tools for solo founders, with real 2026 pricing, free-tier limits, pros and cons, and cheaper alternatives.",
+    "last_updated": "2026-12-02",
+    "price_checked": "December 2, 2026",
+    "author": "SoloStack Editorial",
+    "contact_email": "publicbox@naver.com",
+    "currency_note": "All prices in USD, before tax, as listed by each vendor on December 2, 2026.",
+    "sponsors": []
+  },
+  "categories": [
+    {
+      "slug": "ai-app-builders",
+      "name": "AI App Builders",
+      "short": "Build an app by describing it",
+      "icon": "⌘",
+      "description": "Prompt-to-app platforms that let a solo founder ship a real web app, internal tool, or MVP without hiring a developer.",
+      "intro": "AI app builders turn a written prompt into a working web application: front end, database, auth, and hosting. For a one-person business the appeal is obvious, because the first version of a product no longer needs a contractor or a six-week sprint. The trade-off is that generated code still needs judgement. These four platforms differ mostly in how much control they hand you when the prompt is not enough.",
+      "how_to_choose": "Pick Lovable or Bolt if you want to move from idea to live URL in an afternoon and are happy with a React-style stack. Pick Bubble if the app is the business and you need durable no-code logic, user roles, and native mobile without touching code. Pick v0 if you already work in React, Tailwind, and Vercel and want generated components rather than a whole app."
+    },
+    {
+      "slug": "ai-marketing-seo",
+      "name": "AI Marketing & SEO",
+      "short": "Content and visibility engines",
+      "icon": "↗",
+      "description": "Writing, optimization, and search-intelligence tools that produce content and measure whether it ranks, including in AI search.",
+      "intro": "Marketing is the line item most solo founders try to do themselves, and the one where tool choice changes the outcome most. A writing assistant without a keyword or SERP layer produces confident text that ranks for nothing. An SEO suite without a writing workflow gives you data you cannot act on. The four tools here cover both halves, and the pricing gap between them is large enough that most one-person businesses should buy only one.",
+      "how_to_choose": "Start with Semrush or Ahrefs if you need to find demand and check competitors; both now track AI-search visibility as well as classic rankings. Add Surfer if content production is the bottleneck and you want briefs and on-page scoring. Choose Jasper only when brand voice and campaign volume matter more than cost per article, because it is the most expensive way to write a paragraph."
+    },
+    {
+      "slug": "ai-video-shorts",
+      "name": "AI Video & Shorts",
+      "short": "Short-form video without a studio",
+      "icon": "▶",
+      "description": "Editors, clipping engines, and AI presenters for producing short-form video at a publishing cadence a single person can sustain.",
+      "intro": "Short-form video is the highest-reach organic channel available to a solo founder, and also the one that consumes the most time per asset. This category is about removing that time: clipping long recordings into vertical cuts, generating captions and b-roll automatically, or replacing a camera entirely with an AI presenter. All four tools price by credits or media minutes, so the real cost depends on how much you publish, not on the sticker price.",
+      "how_to_choose": "CapCut is the default editor because the free tier is genuinely usable. Add Opus Clip if you already record long video and need volume. Descript wins when the recording is a talking-head or interview that you want to edit like a document. HeyGen is only worth the credits if you need a presenter in multiple languages and cannot be on camera."
+    },
+    {
+      "slug": "automation-workflows",
+      "name": "Automation & Workflows",
+      "short": "Run the business while you sleep",
+      "icon": "⚙",
+      "description": "Visual automation and AI-agent platforms that connect the apps a one-person business already uses.",
+      "intro": "Automation is where a solo founder buys back hours. The platforms in this category connect apps, move data, and increasingly run AI steps or whole agents inside a workflow. They differ in pricing model more than in capability: per task, per operation, per execution, or per credit. That difference matters more than the feature list once you pass a few thousand runs a month, so the cheapest plan is rarely the cheapest business.",
+      "how_to_choose": "Zapier is the safest default for breadth and reliability. Make is the value pick if you are willing to learn its visual builder. n8n is the right answer for anyone who can run a server, because self-hosting removes both per-task pricing and seat limits. Lindy is different: it is an AI teammate for inbox and meetings rather than a general-purpose connector, so choose it for the work, not the integrations."
+    },
+    {
+      "slug": "knowledge-docs",
+      "name": "Knowledge & Docs",
+      "short": "A second brain that remembers",
+      "icon": "▤",
+      "description": "Notes, research, and meeting-memory tools that keep what a one-person company learns from disappearing.",
+      "intro": "A solo business runs on context: what a client said, what a competitor changed, which decision was made and why. Without a system, that context lives in scattered documents and in your head. This category covers the two ends of the problem — a workspace you write into (Notion) and assistants that capture what you would otherwise lose (Granola, Otter, NotebookLM). None of them are expensive; the cost of not choosing one is re-learning the same things every quarter.",
+      "how_to_choose": "Notion if you want one place for docs, databases, and a light CRM. Granola if your meetings are the main source of decisions and you do not want a bot joining the call. Otter if you need transcripts, recordings, and searchable history across Zoom, Meet, and Teams. NotebookLM if the job is research: it answers only from the sources you give it, with citations, and the free tier is unusually generous."
+    },
+    {
+      "slug": "sales-support",
+      "name": "Sales & Support",
+      "short": "Find buyers and answer them",
+      "icon": "✉",
+      "description": "CRM, prospecting, and customer-conversation tools sized for a company where the founder is still the sales team.",
+      "intro": "Sales tools are usually priced for teams, which is why solo founders overpay or skip them entirely. The four here can each run a one-person pipeline: HubSpot gives a free CRM that is genuinely free, Apollo supplies contact data and sequencing, and Tidio or Intercom handle the conversations that arrive after the first sale. Support is the part founders defer longest and regret most, because unanswered chat on a pricing page quietly kills conversion.",
+      "how_to_choose": "Start with HubSpot's free CRM plus Apollo if outbound is your channel. If your buyers arrive through a website or store, put Tidio on it first: it is a fraction of Intercom's cost and includes an AI agent. Choose Intercom when support itself is the product experience, or when you need Fin to resolve a meaningful share of tickets, and budget for per-outcome AI pricing on top of seats."
+    }
+  ],
+  "tools": [
+    {
+      "slug": "lovable",
+      "name": "Lovable",
+      "category": "ai-app-builders",
+      "tagline": "Prompt to full-stack app, live in minutes",
+      "website": "https://lovable.dev",
+      "score": 4.7,
+      "badge": "Editor's pick",
+      "featured": true,
+      "best_for": "Non-technical founders shipping a first web app or SaaS MVP",
+      "summary": "Lovable is an AI software engineer that builds full-stack web apps from chat prompts, including a database, auth, and hosting. The free plan lets you build; Pro at $25/month adds custom domains and 100 monthly credits. It is the fastest route from an idea to a working URL for a founder who does not write code.",
+      "overview": "Lovable is the clearest example of the 2026 prompt-to-app category: you describe the product, it generates a React front end backed by Supabase, and you iterate by talking to it. In practice the first 80% of an app appears in an afternoon, and the remaining 20% — payment flows, edge cases, permissions — is where you either learn enough to patch the code or decide the app is a prototype. Its credit model means heavy iteration has a visible cost, so it rewards founders who can describe what they want precisely.",
+      "pricing_model": "Freemium with credit-based paid plans",
+      "free_tier": true,
+      "free_tier_detail": "Free plan with monthly free credits, unlimited collaborators, and invite-only publishing on lovable.app domains. No credit card required.",
+      "entry_price": "$25/mo",
+      "price_note": "Pro is $25/month and includes 100 Pro credits; Business is $50/month. Credits roll over for one month on monthly plans.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "month",
+          "note": "Free credits, 5 lovable.app domains, invite-only publishing, community support"
+        },
+        {
+          "name": "Pro",
+          "price": "$25",
+          "period": "month",
+          "note": "100 Pro credits, custom domains, roles and permissions, remove badge, email support"
+        },
+        {
+          "name": "Business",
+          "price": "$50",
+          "period": "month",
+          "note": "100 Business credits, team workspace, SSO, security center, priority support"
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "period": "",
+          "note": "Volume pricing, SCIM, audit logs, Git sync, data residency"
+        }
+      ],
+      "features": [
+        "Chat-driven full-stack app generation (React + Supabase)",
+        "Custom domains and one-click publishing",
+        "GitHub sync and code export",
+        "Design systems and reusable components",
+        "Built-in auth, database, and file storage",
+        "Credit-based top-ups for heavy iteration"
+      ],
+      "pros": [
+        "Fastest idea-to-live-app loop in this comparison",
+        "Clean, modern output that looks designed rather than generated",
+        "Real backend included, not just a static page",
+        "Free plan is enough to evaluate seriously"
+      ],
+      "cons": [
+        "Credits disappear quickly on large refactors",
+        "Complex business logic often needs manual code fixes",
+        "Custom domains and badge removal require Pro",
+        "Less control over infrastructure than a code-first workflow"
+      ],
+      "alternatives": [
+        "bolt-new",
+        "v0",
+        "bubble"
+      ],
+      "alternative_to": [
+        "Bubble",
+        "Replit",
+        "Softr"
+      ],
+      "affiliate": {
+        "status": "active",
+        "details": "Up to $100 one-time commission per qualifying first paid subscription, 30-day referral window",
+        "program": "Impact",
+        "url": "https://lovable.dev/partners/affiliates"
+      },
+      "faq": [
+        {
+          "q": "Can you build a real SaaS product with Lovable?",
+          "a": "Yes for MVPs and small products: Lovable generates a React front end on Supabase with authentication, a database, and hosting. Products with complex billing, background jobs, or strict compliance usually need a developer to finish the last part, but many solo founders launch a paid v1 without writing code."
+        },
+        {
+          "q": "What happens when Lovable credits run out?",
+          "a": "Your app keeps running and your published site stays online. You simply cannot send new build prompts until credits refresh or you buy a top-up, and Pro credits roll over for one month on monthly plans."
+        }
+      ],
+      "source": "https://lovable.dev/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "bolt-new",
+      "name": "Bolt.new",
+      "category": "ai-app-builders",
+      "tagline": "Full-stack apps in the browser, no setup",
+      "website": "https://bolt.new",
+      "score": 4.5,
+      "best_for": "Founders who want code they can export and host anywhere",
+      "summary": "Bolt.new runs a full development environment in the browser and generates full-stack apps from prompts, with clean code export and one-click deploy. The free plan includes 300K tokens per day; Pro is $25/month with 10 million tokens and custom domains. It is the best pick when you intend to own and edit the code later.",
+      "overview": "Bolt.new (from StackBlitz) builds inside WebContainers, so npm installs, dev servers, and file trees all run in the tab without a local setup. That makes it unusually good for founders who want to see and keep the code: you can open any file, edit it directly, and push to GitHub or deploy to Netlify. It is more developer-shaped than Lovable, and the token meter punishes vague prompts, but the result is a codebase rather than a black box.",
+      "pricing_model": "Freemium with token-based plans",
+      "free_tier": true,
+      "free_tier_detail": "Free forever: 300K tokens per day, 1M per month, 3 collaborators, public and private projects, 10MB uploads, Bolt branding on published sites.",
+      "entry_price": "$25/mo",
+      "price_note": "Pro is $25/month with 10M tokens, custom domains, and no Bolt branding. Teams is $30 per member per month. Yearly billing saves up to 28%.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "month",
+          "note": "300K tokens/day, 1M/month, 3 collaborators, Bolt branding"
+        },
+        {
+          "name": "Pro",
+          "price": "$25",
+          "period": "month",
+          "note": "10M tokens/month, custom domain, no branding, private sharing, SEO controls"
+        },
+        {
+          "name": "Teams",
+          "price": "$30",
+          "period": "member/month",
+          "note": "Shared capacity, central billing, admin controls, design system prompts"
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "period": "",
+          "note": "SSO, audit logs, dedicated support, custom SLAs"
+        }
+      ],
+      "features": [
+        "In-browser full-stack environment (WebContainers)",
+        "Token-based AI generation with rollover on Pro",
+        "One-click deploy to Netlify and other hosts",
+        "GitHub export and direct file editing",
+        "Supabase and database integrations",
+        "Private project sharing"
+      ],
+      "pros": [
+        "You get a real, exportable codebase",
+        "No local environment to install or maintain",
+        "Strong at quickly wiring UI plus a database",
+        "Free daily token allowance is enough to test properly"
+      ],
+      "cons": [
+        "Token usage spikes on large debugging sessions",
+        "Free sites carry Bolt branding",
+        "Deep backend work still needs a developer",
+        "Less polished visual output than Lovable out of the box"
+      ],
+      "alternatives": [
+        "lovable",
+        "v0",
+        "bubble"
+      ],
+      "alternative_to": [
+        "Lovable",
+        "Replit"
+      ],
+      "affiliate": {
+        "status": "none",
+        "details": "No affiliate or sponsorship program. A personal referral link pays 15% of a friend's payments, capped at $50 per referral.",
+        "program": "Referral only (Cello)",
+        "url": "https://support.bolt.new/account/referral-program"
+      },
+      "faq": [
+        {
+          "q": "Is Bolt.new the same as StackBlitz?",
+          "a": "Bolt.new is built by StackBlitz and shares its account system. StackBlitz is the browser IDE; Bolt adds the AI agent and app-generation workflow on top of it."
+        },
+        {
+          "q": "Can I host a Bolt app for free?",
+          "a": "You can publish from Bolt, and the free plan includes website hosting, but published sites carry Bolt branding and are capped at roughly 333K web requests. For a custom domain and no branding you need Pro, or export the code and host it elsewhere."
+        }
+      ],
+      "source": "https://bolt.new/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "v0",
+      "name": "v0 by Vercel",
+      "category": "ai-app-builders",
+      "tagline": "React UI generation that ships to Vercel",
+      "website": "https://v0.app",
+      "score": 4.4,
+      "best_for": "React and Next.js developers who want generated components, not a whole app",
+      "summary": "v0 generates React, Tailwind, and shadcn/ui interfaces from prompts and deploys them straight to Vercel. The free plan allows 7 messages a day; paid plans start around $30/month and are billed against model-specific token rates. It is the most developer-native option here and the weakest fit for a non-coder.",
+      "overview": "v0 is best understood as an interface generator rather than an app factory. Ask for a pricing page, a dashboard, or a component and it returns clean, idiomatic React with shadcn/ui styling that you can paste into an existing project. That makes it extremely useful for a solo developer shipping marketing pages and admin screens, and frustrating for someone who wants a database and login handled automatically. Pricing is credit-like: each model has its own token rate, so cost tracks complexity rather than seats.",
+      "pricing_model": "Freemium, token-priced plans",
+      "free_tier": true,
+      "free_tier_detail": "Free plan with 7 messages per day, Vercel deployment, design mode, and GitHub sync.",
+      "entry_price": "$30/mo",
+      "price_note": "Plus is $30/month and Business is $100 per user per month. Usage is metered by model, from $0.10 to $8 per million input tokens depending on the model chosen.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "month",
+          "note": "7 messages/day, deploy to Vercel, design mode, GitHub sync"
+        },
+        {
+          "name": "Plus",
+          "price": "$30",
+          "period": "month",
+          "note": "Higher message and model limits, all models, priority generation"
+        },
+        {
+          "name": "Business",
+          "price": "$100",
+          "period": "user/month",
+          "note": "Team controls, SSO, no training on your data, support SLAs"
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "period": "",
+          "note": "SAML SSO, RBAC, guaranteed performance, dedicated support"
+        }
+      ],
+      "features": [
+        "Prompt-to-React component generation",
+        "Tailwind CSS and shadcn/ui output",
+        "Visual Design Mode for edits without prompts",
+        "Instant Vercel deployment",
+        "GitHub sync and code download",
+        "Multiple model tiers (Mini, Pro, Max)"
+      ],
+      "pros": [
+        "Best-in-class React and Tailwind output",
+        "Component-level control suits existing codebases",
+        "Deploys to Vercel with no configuration",
+        "Free tier is enough for occasional UI work"
+      ],
+      "cons": [
+        "7 messages a day on free runs out fast",
+        "Not a database, auth, or backend solution",
+        "Tied to the React and Vercel ecosystem",
+        "Token pricing is hard to forecast"
+      ],
+      "alternatives": [
+        "lovable",
+        "bolt-new",
+        "bubble"
+      ],
+      "alternative_to": [
+        "Lovable",
+        "Bolt.new"
+      ],
+      "affiliate": {
+        "status": "unverified",
+        "details": "Vercel discontinued the v0 referral credit program in July 2026; a partner registration page still exists but no public commission terms were found.",
+        "program": "Dub Partners (listing only)",
+        "url": "https://v0.app/changelog"
+      },
+      "faq": [
+        {
+          "q": "Do I need to know React to use v0?",
+          "a": "Not to generate a screen, but you do to use the result well. v0 outputs components that expect a React project with Tailwind and shadcn/ui, so a non-developer usually needs Lovable, Bolt, or Bubble instead."
+        },
+        {
+          "q": "Can v0 build a full app with a database?",
+          "a": "Only partly. It focuses on interface and front-end logic and can wire up server actions on Vercel, but database schema, auth, and background jobs are not its strength."
+        }
+      ],
+      "source": "https://v0.app/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "bubble",
+      "name": "Bubble",
+      "category": "ai-app-builders",
+      "tagline": "No-code apps with real logic and a database",
+      "website": "https://bubble.io",
+      "score": 4.4,
+      "best_for": "Founders whose app is the business and must run without a developer",
+      "summary": "Bubble is a mature no-code platform for building production web and mobile apps with a database, workflow logic, and user roles. You can build for free but need Starter at $39/month ($32 billed yearly) to publish a live app. Its AI agent speeds up initial builds, while the app itself stays editable by hand.",
+      "overview": "Bubble is the option for founders who expect to still be running the product in three years without hiring an engineer. Everything is visual but genuinely programmable: database types, backend workflows, API connectors, roles, and native mobile builds. The AI agent shortens the blank-page problem, and Bubble is careful to note that app generation and manual editing do not consume AI credits, so your app never depends on a model subscription. The cost is a real learning curve and workload-unit pricing that takes a month to understand.",
+      "pricing_model": "Freemium with workload-unit and credit limits",
+      "free_tier": true,
+      "free_tier_detail": "Free plan: full visual editor and AI features, 50K workload units and 500 AI credits per month, but you cannot publish a live app.",
+      "entry_price": "$39/mo",
+      "price_note": "Starter is $39/month monthly or $32/month billed yearly. Growth is $134/$119, Team $399/$349. Workload units (WU) meter database and API usage.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "month",
+          "note": "Build and test only, 50K WU, 500 AI credits, no live app"
+        },
+        {
+          "name": "Starter",
+          "price": "$39",
+          "period": "month",
+          "note": "$32 billed yearly. 175K WU, 1,000 AI credits, custom domain, live app"
+        },
+        {
+          "name": "Growth",
+          "price": "$134",
+          "period": "month",
+          "note": "$119 yearly. 250K WU, 2,000 AI credits, 2 editors"
+        },
+        {
+          "name": "Team",
+          "price": "$399",
+          "period": "month",
+          "note": "$349 yearly. 500K WU, 4,000 AI credits, 5 editors"
+        }
+      ],
+      "features": [
+        "Visual database modelling and workflow editor",
+        "AI agent that generates and edits app screens",
+        "Native mobile app publishing on paid plans",
+        "API connector and backend workflows",
+        "User roles, privacy rules, and permissions",
+        "Plugin marketplace and templates"
+      ],
+      "pros": [
+        "Real production capability without code",
+        "Mature ecosystem and hiring pool of Bubble freelancers",
+        "Web and native mobile from one project",
+        "App generation does not consume AI credits"
+      ],
+      "cons": [
+        "Free plan cannot publish a live app",
+        "Workload-unit pricing is hard to predict",
+        "Steep learning curve before the first launch",
+        "Performance ceiling for very complex apps"
+      ],
+      "alternatives": [
+        "lovable",
+        "bolt-new",
+        "v0"
+      ],
+      "alternative_to": [
+        "Lovable",
+        "Softr",
+        "Glide"
+      ],
+      "affiliate": {
+        "status": "active",
+        "details": "20% recurring commission for 12 months on referred subscriptions, via Impact",
+        "program": "Impact",
+        "url": "https://bubble.io/partnerships"
+      },
+      "faq": [
+        {
+          "q": "Is Bubble free to use?",
+          "a": "You can build and test for free indefinitely, but the Free plan cannot publish a live app and has no custom domain. Budget for Starter at $39/month ($32 billed yearly) before you launch."
+        },
+        {
+          "q": "Does Bubble's AI use credits?",
+          "a": "Building or editing with the AI agent and generating images use AI credits. Generating a new app, working in the visual editor, and building through the Bubble MCP do not, so running your app never depends on AI credits."
+        }
+      ],
+      "source": "https://bubble.io/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "jasper",
+      "name": "Jasper",
+      "category": "ai-marketing-seo",
+      "tagline": "On-brand AI writing for marketing teams",
+      "website": "https://www.jasper.ai",
+      "score": 4.2,
+      "best_for": "Founders producing large volumes of on-brand marketing copy",
+      "summary": "Jasper is an AI marketing platform built around brand voice, campaign workflows, and marketing-specific agents. Pro is $69/month month-to-month or $59/month billed yearly, and there is no free plan, only a 7-day trial. It makes sense when brand consistency across many assets matters more than price per word.",
+      "overview": "Jasper has moved from \"AI copywriter\" to a marketing platform: brand voices, knowledge assets, audiences, and agents for jobs like GEO optimization or translation. The output is grounded in your company material, which is the real differentiator against a raw chatbot. For a solo founder the maths is less flattering, because ChatGPT or Claude can produce comparable drafts for a fraction of the price; Jasper earns its fee when multiple people or channels must sound identical and the workflow itself saves hours.",
+      "pricing_model": "Paid only, per seat",
+      "free_tier": false,
+      "free_tier_detail": "No free plan. A 7-day free trial of Pro is available and requires a card; it converts automatically unless cancelled.",
+      "entry_price": "$59/mo",
+      "price_note": "Pro is $69/month or $59/month billed yearly, per seat. Business is custom-priced and adds API access, unlimited brand assets, and custom agents.",
+      "plans": [
+        {
+          "name": "Pro",
+          "price": "$69",
+          "period": "month",
+          "note": "$59/month billed yearly. 1 seat, 2 brand voices, 5 knowledge assets, 3 audiences"
+        },
+        {
+          "name": "Business",
+          "price": "Custom",
+          "period": "",
+          "note": "Unlimited brand assets, custom agents, Jasper Grid, API, governance"
+        }
+      ],
+      "features": [
+        "Brand voice training and tone rules",
+        "Marketing agents for repeatable workflows",
+        "Campaign canvas for multi-asset projects",
+        "Knowledge assets from text, video, and audio",
+        "GEO and translation agents on Business",
+        "API access on Business"
+      ],
+      "pros": [
+        "Consistent on-brand output at volume",
+        "Marketing-specific workflows, not just a chat box",
+        "Strong collaboration features for small teams",
+        "25% recurring affiliate commission for 12 months"
+      ],
+      "cons": [
+        "No free plan, only a card-required trial",
+        "Expensive per seat compared with general chatbots",
+        "Drafts still need a human editor",
+        "Business tier required for API and unlimited brand assets"
+      ],
+      "alternatives": [
+        "surfer-seo",
+        "semrush",
+        "notebooklm"
+      ],
+      "alternative_to": [
+        "Copy.ai",
+        "Writesonic"
+      ],
+      "affiliate": {
+        "status": "active",
+        "details": "25% recurring commission on Pro subscriptions for the first 12 months; 30% after 100 converted leads. Business plans excluded.",
+        "program": "In-house / FirstPromoter",
+        "url": "https://www.jasper.ai/legal/affiliates"
+      },
+      "faq": [
+        {
+          "q": "Is there a free version of Jasper?",
+          "a": "No. Jasper offers a 7-day free trial of the Pro plan that requires a credit card, and it rolls into a paid subscription unless you cancel before the trial ends."
+        },
+        {
+          "q": "Is Jasper worth it for a solo founder?",
+          "a": "Usually not at list price. A general assistant covers most drafting for far less; Jasper pays off when you publish many assets per week and need every one to match a defined brand voice without re-prompting."
+        }
+      ],
+      "source": "https://www.jasper.ai/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "surfer-seo",
+      "name": "Surfer SEO",
+      "category": "ai-marketing-seo",
+      "tagline": "Write and optimize content that ranks",
+      "website": "https://surferseo.com",
+      "score": 4.3,
+      "best_for": "Founders publishing SEO articles consistently",
+      "summary": "Surfer combines a content editor with SERP analysis, AI writing, and AI-search visibility tracking. Discovery starts at $49/month and Essential at $95/month; there is no free plan. It is the most practical tool here for turning a keyword into a brief and an optimized draft.",
+      "overview": "Surfer's core loop is still the strongest in SEO content: analyse the pages ranking for a query, extract the terms and structure they share, and score your draft against them as you write. Around that it has added AI writing and humanizing, plus tracking of how often your brand appears in ChatGPT, Gemini, and AI Overviews. The weakness is cost discipline: no free tier, several plan tiers, and per-article limits mean a solo publisher should pick the smallest plan that covers their cadence.",
+      "pricing_model": "Subscription with tiered article limits",
+      "free_tier": false,
+      "free_tier_detail": "No free plan. Paid plans only, with periodic discounts; a refund window applies rather than a free tier.",
+      "entry_price": "$49/mo",
+      "price_note": "Discovery is $49/month; Essential is $95/month; higher tiers run to $359/month. Prices fluctuate with promotions, and annual billing is cheaper.",
+      "plans": [
+        {
+          "name": "Discovery",
+          "price": "$49",
+          "period": "month",
+          "note": "Entry plan for AI-search tracking and a small content workflow"
+        },
+        {
+          "name": "Essential",
+          "price": "$95",
+          "period": "month",
+          "note": "Full content editor, SERP analyzer, AI SEO assistant, higher article limits"
+        },
+        {
+          "name": "Scale",
+          "price": "$119+",
+          "period": "month",
+          "note": "More AI prompts, seats, and optimization volume"
+        },
+        {
+          "name": "Enterprise",
+          "price": "$359+",
+          "period": "month",
+          "note": "Unlimited optimization, API access, VIP support"
+        }
+      ],
+      "features": [
+        "Content editor with real-time SEO scoring",
+        "SERP analyzer and outline builder",
+        "AI writer and humanizer",
+        "AI visibility tracking across ChatGPT, Gemini, and AI Overviews",
+        "Internal link suggestions",
+        "Google Docs and WordPress integrations"
+      ],
+      "pros": [
+        "Best brief-to-draft workflow for SEO articles",
+        "Clear on-page scoring you can act on",
+        "AI search visibility tracking included",
+        "Generous affiliate program (75-125% first payment)"
+      ],
+      "cons": [
+        "No free plan to test properly",
+        "Article and AI-prompt limits per tier",
+        "Optimization scores can encourage formulaic writing",
+        "Pricier than a plain AI writer"
+      ],
+      "alternatives": [
+        "ahrefs",
+        "semrush",
+        "jasper"
+      ],
+      "alternative_to": [
+        "Frase",
+        "Clearscope",
+        "NeuronWriter"
+      ],
+      "affiliate": {
+        "status": "active",
+        "details": "75% of the first monthly payment (or 15% of a yearly payment) at entry level, rising to 125% / 25% at the top tier; 90-day cookie",
+        "program": "PartnerStack",
+        "url": "https://surferseo.com/affiliate-program/"
+      },
+      "faq": [
+        {
+          "q": "Does Surfer SEO have a free trial?",
+          "a": "No free tier or trial is advertised. Surfer sells paid plans with periodic discounts and a refund policy, so test it in the first billing window if you are unsure."
+        },
+        {
+          "q": "Do I still need Ahrefs or Semrush with Surfer?",
+          "a": "Usually yes. Surfer optimizes and tracks AI visibility but is not a full backlink and keyword database. Most solo publishers pair a research suite with Surfer for production."
+        }
+      ],
+      "source": "https://surferseo.com/pricing/",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "ahrefs",
+      "name": "Ahrefs",
+      "category": "ai-marketing-seo",
+      "tagline": "The backlink and search data benchmark",
+      "website": "https://ahrefs.com",
+      "score": 4.6,
+      "best_for": "Founders who need serious keyword, backlink, and AI-visibility data",
+      "summary": "Ahrefs is the reference dataset for backlinks, keywords, and site audits, now with AI prompt tracking. Plans start at $129/month billed yearly, and there is no full free account. It is the tool to buy when search data is a core input to the business, not a nice-to-have.",
+      "overview": "Ahrefs remains the standard against which other SEO datasets are measured, particularly for backlinks. Site Explorer, Keywords Explorer, Rank Tracker, and Site Audit cover the research-to-monitoring loop, and Brand Radar now tracks how often a brand appears in AI answers. The catch is price and credit structure: even Lite costs $129/month and gives one user 1,000 credits, so a solo founder should know which reports they actually use before signing up.",
+      "pricing_model": "Subscription, credit-limited",
+      "free_tier": false,
+      "free_tier_detail": "No full free account. Free Webmaster Tools and free keyword tools cover a limited set of checks and a small site audit.",
+      "entry_price": "$129/mo",
+      "price_note": "Lite $129/month, Standard $249/month, Advanced $449/month when billed yearly (save up to 17%). No affiliate program.",
+      "plans": [
+        {
+          "name": "Lite",
+          "price": "$129",
+          "period": "month",
+          "note": "1 user, 1,000 credits, 5 projects, 6 months history, AI prompt checks"
+        },
+        {
+          "name": "Standard",
+          "price": "$249",
+          "period": "month",
+          "note": "2,000 tracked keywords, 500K crawl credits, content explorer"
+        },
+        {
+          "name": "Advanced",
+          "price": "$449",
+          "period": "month",
+          "note": "5,000 tracked keywords, 1.5M crawl credits, API and MCP access"
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "period": "",
+          "note": "Brand Radar at scale, high-volume prompt tracking, SSO"
+        }
+      ],
+      "features": [
+        "Site Explorer with one of the largest backlink indexes",
+        "Keywords Explorer and keyword difficulty",
+        "Rank Tracker and SERP history",
+        "Site Audit with always-on crawling",
+        "Brand Radar for AI prompt visibility",
+        "API and MCP server access"
+      ],
+      "pros": [
+        "Best backlink data in the market",
+        "Deep historical SERP and keyword data",
+        "AI visibility tracking built into the same subscription",
+        "Audit and rank tracking cover the whole workflow"
+      ],
+      "cons": [
+        "No free plan and no affiliate program",
+        "Credit system constrains heavy research",
+        "Expensive for a pre-revenue founder",
+        "Dense interface with a real learning curve"
+      ],
+      "alternatives": [
+        "semrush",
+        "surfer-seo",
+        "jasper"
+      ],
+      "alternative_to": [
+        "Semrush",
+        "Moz Pro",
+        "SE Ranking"
+      ],
+      "affiliate": {
+        "status": "none",
+        "details": "Ahrefs does not run a public affiliate program and has said it has no plans to relaunch one.",
+        "program": "None",
+        "url": "https://ahrefs.com/blog/ahrefs-affiliate-program/"
+      },
+      "faq": [
+        {
+          "q": "Does Ahrefs have a free plan?",
+          "a": "Not a full account. Ahrefs offers free Webmaster Tools (site audit and backlink checks for sites you verify) and a set of free keyword tools, but research features such as Keywords Explorer require a paid plan."
+        },
+        {
+          "q": "Is Ahrefs or Semrush better for a solo founder?",
+          "a": "Ahrefs wins on backlink data and clean reporting; Semrush bundles more channels and often costs less at entry. If you only publish content and check competitors, Semrush's lower first tier is usually the easier business decision."
+        }
+      ],
+      "source": "https://ahrefs.com/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "semrush",
+      "name": "Semrush",
+      "category": "ai-marketing-seo",
+      "tagline": "All-in-one SEO and AI search visibility",
+      "website": "https://www.semrush.com",
+      "score": 4.5,
+      "best_for": "One-person marketing departments running SEO, content, and AI visibility",
+      "summary": "Semrush bundles keyword research, competitor analysis, site audits, content tools, and AI-search tracking. There is a usable free tier, and paid plans run from $139/month for SEO to $199/month for SEO plus AI Search. It is the broadest single subscription in this category.",
+      "overview": "Semrush is the widest net you can cast with one login: organic and paid research, backlinks, local listings, content optimization, social, and now AI visibility across ChatGPT, Gemini, and Perplexity. Its 2026 pricing split the product into SEO, Starter, Pro+, and Advanced, which is good value if you use several toolkits and confusing if you only need keywords. A solo founder should start on the cheapest plan that includes the reports they will actually open weekly, not the plan with the longest feature list.",
+      "pricing_model": "Freemium with tiered toolkits",
+      "free_tier": true,
+      "free_tier_detail": "Free account: 1 demo project and 10 reports per day across the main tools, with limited AI visibility features.",
+      "entry_price": "$139/mo",
+      "price_note": "SEO $139/month ($117.33 billed yearly), Starter $199 ($165.17), Pro+ $299 ($248.17). Advanced is custom. Extra brands cost $99/month.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "month",
+          "note": "1 demo project, 10 reports/day, limited AI visibility"
+        },
+        {
+          "name": "SEO",
+          "price": "$139",
+          "period": "month",
+          "note": "5 sites, 500 keywords/day, site audit, position tracking"
+        },
+        {
+          "name": "Starter",
+          "price": "$199",
+          "period": "month",
+          "note": "SEO + AI Search: 50 AI prompts/day, MCP access, AI-ready site audit"
+        },
+        {
+          "name": "Pro+",
+          "price": "$299",
+          "period": "month",
+          "note": "15 sites, 1,500 keywords, 100 prompts/day, historical data, content tools"
+        }
+      ],
+      "features": [
+        "Keyword and competitor research",
+        "Site Audit and Position Tracking",
+        "AI visibility across ChatGPT, Gemini, Perplexity, Google",
+        "Content template and SEO writing assistant",
+        "Backlink analytics",
+        "MCP access on SEO + AI plans"
+      ],
+      "pros": [
+        "Broadest feature set for one subscription",
+        "Free tier lets you validate before paying",
+        "$100-300 per sale affiliate program, 120-day cookie",
+        "AI visibility and classic SEO in one dashboard"
+      ],
+      "cons": [
+        "Entry price is high for pre-revenue founders",
+        "Feature and toolkit sprawl is hard to navigate",
+        "Limits per plan can force an upgrade quickly",
+        "Advanced reporting feels built for agencies, not solos"
+      ],
+      "alternatives": [
+        "ahrefs",
+        "surfer-seo",
+        "jasper"
+      ],
+      "alternative_to": [
+        "Ahrefs",
+        "Moz Pro",
+        "SE Ranking"
+      ],
+      "affiliate": {
+        "status": "active",
+        "details": "$10 per free trial plus $100-$300 per sale depending on product and quarterly sales tier; 120-day cookie",
+        "program": "Impact",
+        "url": "https://www.semrush.com/lp/affiliate-program/en/"
+      },
+      "faq": [
+        {
+          "q": "Can I use Semrush for free?",
+          "a": "Yes, with tight limits: one demo project and ten reports per day. It is enough to evaluate the interface and run a few keyword checks, not to run ongoing SEO."
+        },
+        {
+          "q": "What is the difference between Semrush SEO and Starter?",
+          "a": "SEO covers classic search with 5 sites and 500 tracked keywords. Starter adds the full AI visibility toolkit, including 50 tracked prompts per day, AI-ready site audits, and MCP access."
+        }
+      ],
+      "source": "https://www.semrush.com/pricing/",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "capcut",
+      "name": "CapCut",
+      "category": "ai-video-shorts",
+      "tagline": "Free video editing with a capable Pro tier",
+      "website": "https://www.capcut.com",
+      "score": 4.5,
+      "best_for": "Solo creators publishing short-form video daily",
+      "summary": "CapCut is a desktop and mobile editor with templates, auto captions, and AI tools, and its free tier is good enough to publish professionally. Pro is $19.99/month with 1,200 AI credits, and Ultra is $79/month. It is the default choice for short-form video on a zero budget.",
+      "overview": "CapCut became the default short-form editor because it is fast, template-driven, and free where it counts: cutting, captions, transitions, and export for social platforms. The paid tiers are now mostly about AI generation credits and premium templates, which is where the real cost of volume lives. A solo founder can run a serious posting cadence on the free plan, then move to Pro when AI captions, background removal, or template access become the bottleneck.",
+      "pricing_model": "Freemium with AI credits",
+      "free_tier": true,
+      "free_tier_detail": "Free plan with core editing tools, free templates, and basic export. Premium templates and most AI generation require Pro or credits.",
+      "entry_price": "$19.99/mo",
+      "price_note": "Pro is $19.99/month with 1,200 AI credits; Ultra is $79/month with 8,645 credits; Teams is discounted per seat on annual billing. Prices vary by region.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "month",
+          "note": "Core editing, free templates, basic export"
+        },
+        {
+          "name": "Pro",
+          "price": "$19.99",
+          "period": "month",
+          "note": "1,200 AI credits, all premium templates and features, 1TB storage"
+        },
+        {
+          "name": "Ultra",
+          "price": "$79",
+          "period": "month",
+          "note": "8,645 AI credits, exclusive AI features, highest generation limits"
+        },
+        {
+          "name": "Teams",
+          "price": "from $12.49",
+          "period": "seat/month",
+          "note": "Per-seat pricing with brand kit and shared assets on annual billing"
+        }
+      ],
+      "features": [
+        "Timeline editing on desktop and mobile",
+        "Auto captions and animated caption templates",
+        "AI background removal and reframing",
+        "Template library for social formats",
+        "Text-to-video and AI image generation",
+        "Direct export presets for TikTok, Reels, Shorts"
+      ],
+      "pros": [
+        "Free tier covers real production work",
+        "Fastest editor for vertical social video",
+        "Same project across phone and desktop",
+        "Affiliate program pays up to 35% recurring"
+      ],
+      "cons": [
+        "AI features are credit-metered",
+        "Affiliate commissions limited to US, UK, Germany, France",
+        "Privacy and data-residency concerns for some businesses",
+        "Feature availability differs by country"
+      ],
+      "alternatives": [
+        "descript",
+        "opus-clip",
+        "heygen"
+      ],
+      "alternative_to": [
+        "Adobe Premiere Pro",
+        "InVideo AI",
+        "VEED"
+      ],
+      "affiliate": {
+        "status": "active",
+        "details": "Up to 35% recurring commission on new CapCut Pro subscribers from the US, UK, Germany, and France, capped at $15,000; 5-day approval, $10 payout minimum",
+        "program": "Impact",
+        "url": "https://www.capcut.com/partners/affiliate-program"
+      },
+      "faq": [
+        {
+          "q": "Is CapCut really free?",
+          "a": "The editor is free for core editing, captions, and standard exports. Premium templates, most AI generation, and some effects require Pro, which is $19.99/month and includes 1,200 AI credits."
+        },
+        {
+          "q": "Can I use CapCut videos commercially?",
+          "a": "Generally yes for your own footage, but check the licence on stock assets, music, and templates you use. CapCut's terms restrict some commercial uses of its built-in content, so keep receipts and read the asset licence before running paid ads."
+        }
+      ],
+      "source": "https://www.capcut.com/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "opus-clip",
+      "name": "Opus Clip",
+      "category": "ai-video-shorts",
+      "tagline": "Turn long recordings into ready-to-post clips",
+      "website": "https://www.opus.pro",
+      "score": 4.4,
+      "best_for": "Podcasters and webinar hosts who need clip volume",
+      "summary": "Opus Clip cuts long videos into vertical shorts, adds captions, and scores each clip's virality. Free covers basic clipping with watermarks; Starter is $15/month and Pro $29/month. It is the fastest way to turn one recording into a week of posts.",
+      "overview": "Opus Clip's job is narrow and well done: take an hour of talking, find the moments most likely to travel, reframe them for vertical, caption them, and hand you a queue. The AI copilot lets you re-prompt for a different angle or clip length, and the brand kit keeps output consistent. Quality still depends on the source; a rambling recording produces rambling clips. For founders who already record calls or videos, it converts sunk time into distribution.",
+      "pricing_model": "Freemium with credit-based plans",
+      "free_tier": true,
+      "free_tier_detail": "Free plan with limited monthly clipping minutes, watermark, and basic caption templates. Up to 10GB per source video.",
+      "entry_price": "$15/mo",
+      "price_note": "Starter $15/month, Pro $29/month (billed monthly; annual is cheaper). Credits are shared across clipping, AI editing, and voice features.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "month",
+          "note": "Limited clipping credits, watermarked captions, basic templates"
+        },
+        {
+          "name": "Starter",
+          "price": "$15",
+          "period": "month",
+          "note": "More credits, no watermark, virality score, AI captions, brand kit"
+        },
+        {
+          "name": "Pro",
+          "price": "$29",
+          "period": "month",
+          "note": "Higher limits, AI B-roll, voice-over, speaker-based caption colors"
+        },
+        {
+          "name": "Business",
+          "price": "Custom",
+          "period": "",
+          "note": "Team seats, custom limits, priority processing"
+        }
+      ],
+      "features": [
+        "AI clip detection with virality score",
+        "Auto captions with animated templates",
+        "Auto reframe to 9:16 with object tracking",
+        "AI B-roll, voice-over, and speech cleanup",
+        "Brand kit and custom fonts",
+        "Multi-language transcription"
+      ],
+      "pros": [
+        "Turns one long video into many posts",
+        "Captions and reframing are genuinely usable",
+        "Virality score helps pick what to publish",
+        "25% recurring affiliate commission for 12 months"
+      ],
+      "cons": [
+        "Watermark and limits on free",
+        "Credits run out with heavy clipping",
+        "Editing control is narrower than a real editor",
+        "Output can feel templated across clips"
+      ],
+      "alternatives": [
+        "capcut",
+        "descript",
+        "heygen"
+      ],
+      "alternative_to": [
+        "Vizard",
+        "Klaviyo",
+        "Submagic"
+      ],
+      "affiliate": {
+        "status": "active",
+        "details": "25% of subscription price for up to 12 months on Starter and Pro; annual plans pay 25% once; $20 minimum payout",
+        "program": "Rewardful",
+        "url": "https://www.opus.pro/affiliate"
+      },
+      "faq": [
+        {
+          "q": "How many clips can Opus Clip make from one video?",
+          "a": "It depends on your credit balance and the source length; a single long recording typically yields 10-30 candidate clips, and the plan limits how many you can process per month."
+        },
+        {
+          "q": "Is Opus Clip better than editing manually in CapCut?",
+          "a": "Faster, not better. Opus wins on volume and first-pass captions; CapCut gives you frame-level control when a clip needs real editing."
+        }
+      ],
+      "source": "https://www.opus.pro/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "heygen",
+      "name": "HeyGen",
+      "category": "ai-video-shorts",
+      "tagline": "AI presenters and video translation",
+      "website": "https://www.heygen.com",
+      "score": 4.3,
+      "best_for": "Founders who need a presenter on camera without filming",
+      "summary": "HeyGen generates videos with realistic AI avatars and translates them into 175+ languages. Free allows 3 watermarked videos a month; Creator is $29/month and Pro $49/month with more credits and 4K export. It is the pick when you cannot be on camera or need localized versions fast.",
+      "overview": "HeyGen's avatars have crossed the point where a short product explainer is believable, and its translation keeps your voice and lip movement across languages. That combination is valuable for a solo founder selling internationally, where re-filming for each market is impossible. The economics are credit-based, so a two-minute video per week is comfortable on Creator while a daily publishing schedule pushes you to Pro or Business. It is not a replacement for authentic on-camera content, but it is a credible substitute for corporate explainers.",
+      "pricing_model": "Freemium with credit tiers",
+      "free_tier": true,
+      "free_tier_detail": "Free: 3 videos per month, up to 1 minute each, watermarked, one custom avatar, 30+ languages.",
+      "entry_price": "$29/mo",
+      "price_note": "Creator $29/month (600 credits, 1080p, no branding, 175+ languages); Pro $49/month (1,000 credits, 4K, 30-minute videos). Yearly billing gives two months free.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "month",
+          "note": "3 videos/month, 1 minute each, watermark"
+        },
+        {
+          "name": "Creator",
+          "price": "$29",
+          "period": "month",
+          "note": "600 credits, 1080p, no branding, custom avatar, 175+ languages"
+        },
+        {
+          "name": "Pro",
+          "price": "$49",
+          "period": "month",
+          "note": "1,000 credits, 4K export, 30-minute videos, Avatar 6 Pro, voice clone"
+        },
+        {
+          "name": "Business",
+          "price": "Custom",
+          "period": "",
+          "note": "Team seats, brand controls, higher limits"
+        }
+      ],
+      "features": [
+        "Photorealistic avatars and avatar cloning",
+        "Video translation with lip sync",
+        "175+ languages and dialects",
+        "Text-to-video with stock and generated scenes",
+        "Voice cloning and text-to-speech",
+        "Brand kits and team workspaces"
+      ],
+      "pros": [
+        "Convincing avatars for explainer content",
+        "Best-in-class translation with lip sync",
+        "Free tier for testing the quality",
+        "Fast turnaround versus filming"
+      ],
+      "cons": [
+        "Credits limit output volume",
+        "Affiliate program is creators-only, 5K+ followers, no blog/SEO",
+        "Overdone use of avatars can hurt trust",
+        "Enterprise features priced separately"
+      ],
+      "alternatives": [
+        "capcut",
+        "opus-clip",
+        "descript"
+      ],
+      "alternative_to": [
+        "Synthesia",
+        "D-ID"
+      ],
+      "affiliate": {
+        "status": "creator-only",
+        "details": "Affiliate Creator Program: 20% for 6 months (rising to 25-30% with volume). Requires 5K+ followers; blog/SEO-only promotion is excluded.",
+        "program": "Rewardful",
+        "url": "https://www.heygen.com/geniverse/affiliate-program"
+      },
+      "faq": [
+        {
+          "q": "Can I make a video with my own face in HeyGen?",
+          "a": "Yes. Creator and above include a custom video avatar built from your own recording, and Pro adds a professional voice clone so the avatar speaks in your voice."
+        },
+        {
+          "q": "Are HeyGen videos good enough for ads?",
+          "a": "For explainers and localized variants, yes if the script is tight. Viewers still notice synthetic delivery on longer pieces, so keep avatar videos short and use real footage where trust matters."
+        }
+      ],
+      "source": "https://www.heygen.com/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "descript",
+      "name": "Descript",
+      "category": "ai-video-shorts",
+      "tagline": "Edit video by editing the transcript",
+      "website": "https://www.descript.com",
+      "score": 4.4,
+      "best_for": "Talking-head video, podcasts, and course recordings",
+      "summary": "Descript turns recordings into editable text so you can cut video by deleting words, then adds Studio Sound, filler removal, and clip creation. Free includes 60 media minutes a month; Hobbyist is $16/month and Creator $24/month. It is the most efficient editor for spoken-word content.",
+      "overview": "Descript's insight is that most talking-head edits are really text edits: remove the false start, delete the tangent, tighten the pause. Working from a transcript makes that fast and precise, and the AI tools around it — Studio Sound, filler-word removal, eye contact correction, dubbing — remove the tedious parts of production. It is less useful for highly visual edits, where a timeline editor still wins, and the media-hour and AI-credit limits mean long recordings need a bigger plan.",
+      "pricing_model": "Freemium with media hours and AI credits",
+      "free_tier": true,
+      "free_tier_detail": "Free: 60 media minutes per month, 720p export, watermark-free, core AI tools with limited credits.",
+      "entry_price": "$16/mo",
+      "price_note": "Hobbyist $16/month (10 media hours, 400 AI credits, 1080p), Creator $24/month (30 hours, 800 credits, 4K), Business $50/month (40 hours, dubbing, avatars). Annual billing saves up to 35%.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "month",
+          "note": "60 media minutes/month, core editing, limited AI credits"
+        },
+        {
+          "name": "Hobbyist",
+          "price": "$16",
+          "period": "month",
+          "note": "10 media hours, 400 AI credits, 1080p watermark-free"
+        },
+        {
+          "name": "Creator",
+          "price": "$24",
+          "period": "month",
+          "note": "30 media hours, 800 AI credits, 4K export, full Underlord access"
+        },
+        {
+          "name": "Business",
+          "price": "$50",
+          "period": "month",
+          "note": "40 media hours, 1,500 credits, dubbing in 30+ languages, avatars"
+        }
+      ],
+      "features": [
+        "Text-based video and audio editing",
+        "Studio Sound noise removal",
+        "Filler word and bad-take removal",
+        "Clip creation for social formats",
+        "AI dubbing and voice cloning",
+        "Screen recording and transcription"
+      ],
+      "pros": [
+        "Fastest workflow for spoken-word editing",
+        "Studio Sound rescues poor audio",
+        "Clips and dubbing included in one tool",
+        "Transparent per-hour pricing"
+      ],
+      "cons": [
+        "Media-hour caps bite on long projects",
+        "Heavy desktop app with a learning curve",
+        "Not built for motion-graphics editing",
+        "AI credits are shared across features"
+      ],
+      "alternatives": [
+        "capcut",
+        "opus-clip",
+        "heygen"
+      ],
+      "alternative_to": [
+        "Adobe Premiere Pro",
+        "Riverside"
+      ],
+      "affiliate": {
+        "status": "active",
+        "details": "$25 flat commission per new paying subscriber; no minimum payout, monthly PayPal",
+        "program": "In-house",
+        "url": "https://www.descript.com/affiliate"
+      },
+      "faq": [
+        {
+          "q": "Can Descript edit video without a transcript?",
+          "a": "Yes, it has a timeline and scene editor, but its advantage is text-based editing. If your content has no speech, a conventional editor is usually faster."
+        },
+        {
+          "q": "How long can a Descript project be?",
+          "a": "On free and Hobbyist plans, media minutes are the limit (60 minutes and 10 hours per month respectively). Individual recordings can be long, but total processed media counts against the plan."
+        }
+      ],
+      "source": "https://www.descript.com/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "zapier",
+      "name": "Zapier",
+      "category": "automation-workflows",
+      "tagline": "Connect 8,000+ apps without code",
+      "website": "https://zapier.com",
+      "score": 4.5,
+      "best_for": "Founders who need reliability and the widest app coverage",
+      "summary": "Zapier connects thousands of apps with no-code workflows and now runs AI-agent-built automations. The free plan includes 100 tasks a month; Professional starts at $19.99/month billed yearly. It is the safest default when an integration must simply work.",
+      "overview": "Zapier's advantage is breadth and reliability: if two business apps exist, there is probably a Zapier connector, and the runs tend to keep running. In 2026 it also became a runtime for AI agents, with Next Gen Zaps buildable from Claude or ChatGPT through MCP. The trade-off is task-based pricing, which gets expensive when a workflow loops over rows, and the free plan's single-step limitation, which makes it a demo rather than a system.",
+      "pricing_model": "Freemium, priced by tasks",
+      "free_tier": true,
+      "free_tier_detail": "Free: 100 tasks per month, two-step Zaps, single-step workflows, 15-minute polling.",
+      "entry_price": "$19.99/mo",
+      "price_note": "Professional from $19.99/month billed yearly (higher month-to-month) with multi-step Zaps and 2-minute polling. Team is $69/month; Enterprise is custom.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "month",
+          "note": "100 tasks/month, 2-step Zaps, 15-minute polling"
+        },
+        {
+          "name": "Professional",
+          "price": "$19.99",
+          "period": "month",
+          "note": "Multi-step Zaps, unlimited actions, 2-minute polling, premium apps"
+        },
+        {
+          "name": "Team",
+          "price": "$69",
+          "period": "month",
+          "note": "25 users, shared Zaps, SSO, priority support"
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "period": "",
+          "note": "Unlimited users, advanced controls, observability"
+        }
+      ],
+      "features": [
+        "8,000+ app integrations",
+        "Multi-step Zaps with filters and paths",
+        "AI steps and agent-built Zaps",
+        "MCP server for AI assistants",
+        "Webhooks and code steps",
+        "Run history and error handling"
+      ],
+      "pros": [
+        "Unmatched integration coverage",
+        "Very reliable execution and error alerts",
+        "AI/MCP support for agent workflows",
+        "Free tier to validate an idea"
+      ],
+      "cons": [
+        "Task pricing punishes loops and high volume",
+        "Free plan allows only two-step Zaps",
+        "No public commission rate; referral rewards are fixed amounts",
+        "Premium apps need a paid plan"
+      ],
+      "alternatives": [
+        "make",
+        "n8n",
+        "lindy"
+      ],
+      "alternative_to": [
+        "Make",
+        "Pabbly Connect",
+        "Power Automate"
+      ],
+      "affiliate": {
+        "status": "partner-program",
+        "details": "No classic affiliate percentage. Approved publishers earn one-time fixed referral rewards through PartnerStack; the amount is set in the partner portal and is not published.",
+        "program": "PartnerStack",
+        "url": "https://zapier.com/legal/ambassador-affiliate-terms"
+      },
+      "faq": [
+        {
+          "q": "How many tasks does Zapier's free plan include?",
+          "a": "100 tasks per month, and free Zaps are limited to two steps. A task is counted each time an action runs successfully, so a busy automation can exhaust the allowance in days."
+        },
+        {
+          "q": "Is Zapier or Make cheaper?",
+          "a": "Make is usually cheaper per operation, especially at volume, while Zapier charges more for the same work but offers broader app coverage and simpler reliability. Compare the actual task count of your workflows before choosing."
+        }
+      ],
+      "source": "https://zapier.com/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "make",
+      "name": "Make",
+      "category": "automation-workflows",
+      "tagline": "Visual automation with the best price per step",
+      "website": "https://www.make.com",
+      "score": 4.4,
+      "best_for": "Founders who want complex automations at low cost",
+      "summary": "Make is a visual automation builder with routers, iterators, and error handling, priced per operation rather than per task. Free includes 1,000 credits a month; Core starts around $9-12/month billed yearly. It is the value choice once your workflows get complicated.",
+      "overview": "Make (formerly Integromat) shows the whole scenario as a map, which makes branching, looping, and error paths easier to reason about than a linear list of steps. Its credit pricing is usually several times cheaper than Zapier at the same volume, and the free tier allows two active scenarios. The cost is cognitive: the builder is powerful and unforgiving, and a badly designed iterator can burn credits quickly. Budget an evening to learn it and it pays for itself in the first month.",
+      "pricing_model": "Freemium, priced by credits",
+      "free_tier": true,
+      "free_tier_detail": "Free: 1,000 credits per month, 2 active scenarios, minimum 15-minute scheduling interval.",
+      "entry_price": "$9/mo",
+      "price_note": "Core from $9/month billed yearly (US price list $12; month-to-month $10.59-16) for 10,000 credits. Pro $16-21/month, Teams $29-38/month. Prices vary by country.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "month",
+          "note": "1,000 credits, 2 active scenarios, 15-minute minimum interval"
+        },
+        {
+          "name": "Core",
+          "price": "from $9",
+          "period": "month",
+          "note": "10,000 credits, unlimited active scenarios, minute-level scheduling, API"
+        },
+        {
+          "name": "Pro",
+          "price": "from $16",
+          "period": "month",
+          "note": "Priority execution, custom variables, full log search"
+        },
+        {
+          "name": "Teams",
+          "price": "from $29",
+          "period": "month",
+          "note": "Roles, shared templates, team collaboration"
+        }
+      ],
+      "features": [
+        "Visual scenario builder with routers and iterators",
+        "2,000+ app integrations",
+        "Error handling and retries",
+        "Scheduled and webhook triggers",
+        "AI modules and Make AI Agents",
+        "Custom apps and HTTP modules"
+      ],
+      "pros": [
+        "Cheapest per-operation pricing in this group",
+        "Powerful logic for complex scenarios",
+        "Generous 35% affiliate commission for 12 months",
+        "Free tier with two live scenarios"
+      ],
+      "cons": [
+        "Steep learning curve for non-technical users",
+        "Credit accounting is not intuitive",
+        "Pricing differs by country, which confuses comparisons",
+        "Support is slower than Zapier's"
+      ],
+      "alternatives": [
+        "zapier",
+        "n8n",
+        "lindy"
+      ],
+      "alternative_to": [
+        "Zapier",
+        "Pabbly Connect",
+        "Integromat"
+      ],
+      "affiliate": {
+        "status": "active",
+        "details": "35% commission on all referrals for 12 months from registration; $100 minimum plus 3 paying users per payout",
+        "program": "In-house",
+        "url": "https://www.make.com/en/affiliate"
+      },
+      "faq": [
+        {
+          "q": "What is a Make credit?",
+          "a": "One credit is roughly one module action: reading a record, writing a row, or calling an API. Most actions cost one credit, some AI features cost more, and routers and error handlers are free."
+        },
+        {
+          "q": "Why is Make's price different on different sites?",
+          "a": "Make shows country-specific price lists. At 10,000 credits, Core can appear as $9 or $12 per month billed yearly, with month-to-month billing higher again. Check the list for your billing country."
+        }
+      ],
+      "source": "https://www.make.com/en/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "n8n",
+      "name": "n8n",
+      "category": "automation-workflows",
+      "tagline": "Self-hosted automation you actually own",
+      "website": "https://n8n.io",
+      "score": 4.6,
+      "best_for": "Technical founders who want unlimited executions for free",
+      "summary": "n8n is a source-available automation platform you can self-host for free, with unlimited workflows and users. Cloud plans start at €20/month billed yearly. It combines a visual builder with real code and native AI-agent nodes, making it the strongest option for a technical solo founder.",
+      "overview": "n8n is the automation tool that respects a developer's instincts: nodes are JavaScript, you can drop into code at any point, and the whole thing runs on your own server for the price of a VPS. It charges per workflow execution rather than per step or per user, which makes complex automations dramatically cheaper than task-based rivals. The catch is ownership: you patch it, back it up, and monitor it. For a founder comfortable with Docker that is a feature, not a cost.",
+      "pricing_model": "Free self-hosted; paid cloud",
+      "free_tier": true,
+      "free_tier_detail": "Community Edition is free to self-host with unlimited users and workflows (fair-code licence). n8n Cloud has no free tier, only a paid plan.",
+      "entry_price": "€20/mo",
+      "price_note": "n8n Cloud Starter €20/month billed yearly, Pro €50/month, Business €667/month. Self-hosted Community Edition is free apart from your server.",
+      "plans": [
+        {
+          "name": "Community (self-hosted)",
+          "price": "$0",
+          "period": "month",
+          "note": "Unlimited users and workflows; you host and maintain it"
+        },
+        {
+          "name": "Starter (Cloud)",
+          "price": "€20",
+          "period": "month",
+          "note": "2,500 executions, 5 concurrent, AI nodes, 1,600 assistant credits"
+        },
+        {
+          "name": "Pro (Cloud)",
+          "price": "€50",
+          "period": "month",
+          "note": "10,000 executions, 50 concurrent, workflow history, admin roles"
+        },
+        {
+          "name": "Business (Cloud)",
+          "price": "€667",
+          "period": "month",
+          "note": "SSO, environments, Git version control, queue mode"
+        }
+      ],
+      "features": [
+        "Visual workflow builder with code nodes",
+        "400+ integrations plus custom HTTP",
+        "Native AI agent and MCP nodes",
+        "Self-hosting with Docker",
+        "Version control and environments on Business",
+        "Execution-based pricing, unlimited users"
+      ],
+      "pros": [
+        "Free and unlimited when self-hosted",
+        "Code and visual steps in the same workflow",
+        "30% affiliate commission for 12 months",
+        "Best fit for AI agent automations"
+      ],
+      "cons": [
+        "Self-hosting requires real ops work",
+        "Cloud plans are pricier than Make at low volume",
+        "No managed support for the free edition",
+        "Community templates vary in quality"
+      ],
+      "alternatives": [
+        "make",
+        "zapier",
+        "lindy"
+      ],
+      "alternative_to": [
+        "Zapier",
+        "Make",
+        "Activepieces"
+      ],
+      "affiliate": {
+        "status": "active",
+        "details": "30% commission on n8n Cloud referrals for the first 12 months; €100 minimum payout via PayPal; no paid ads allowed",
+        "program": "PartnerStack",
+        "url": "https://n8n.io/affiliates/"
+      },
+      "faq": [
+        {
+          "q": "Is self-hosted n8n really free?",
+          "a": "Yes, under a fair-code licence: unlimited workflows and users on your own infrastructure. You pay for the server and your time, and some enterprise features are licensed separately."
+        },
+        {
+          "q": "Do I need to code to use n8n?",
+          "a": "No, but it helps. Most workflows can be built visually; the code nodes and expressions are where n8n becomes more capable than purely visual tools."
+        }
+      ],
+      "source": "https://n8n.io/pricing/",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "lindy",
+      "name": "Lindy",
+      "category": "automation-workflows",
+      "tagline": "An AI teammate for inbox and meetings",
+      "website": "https://www.lindy.ai",
+      "score": 4.2,
+      "best_for": "Founders drowning in email, scheduling, and follow-ups",
+      "summary": "Lindy is an AI assistant that lives in Slack, manages email and meetings, and runs scheduled routines across 3,000+ integrations. Free gives $50 of credits for 7 days; Team starts at $29.99/month for 3,000 credits. It is automation aimed at knowledge work rather than app plumbing.",
+      "overview": "Lindy approaches automation from the work rather than the workflow: instead of building a map between two apps, you give an assistant a job — triage this inbox, prep this meeting, chase this follow-up — and it runs on a schedule or a trigger. The Slack-native interface makes it feel like a colleague, and computer use lets it operate tools that lack an API. The limits are cost and maturity: credits are consumed by model calls, and a young product occasionally needs supervision.",
+      "pricing_model": "Credit-based subscription",
+      "free_tier": true,
+      "free_tier_detail": "Free: $50 in credits, valid for 7 days, with setup in minutes.",
+      "entry_price": "$29.99/mo",
+      "price_note": "Team is $29.99/month for 3,000 credits per active user, scaling to $999.95 for 175,000 credits. Top-ups cost $10 per 1,000 credits. Enterprise is custom.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "",
+          "note": "$50 credits for 7 days"
+        },
+        {
+          "name": "Team",
+          "price": "$29.99",
+          "period": "month",
+          "note": "3,000 credits per user, pooled, model choice, computer use, iMessage"
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "period": "",
+          "note": "HIPAA BAA, SSO/SCIM, audit logs, dedicated support"
+        }
+      ],
+      "features": [
+        "Slack-native assistant with scheduled routines",
+        "Inbox triage and reply drafting in your voice",
+        "Meeting notes, prep, and follow-up",
+        "3,000+ app integrations",
+        "Computer use for tools without APIs",
+        "Custom skills and MCP support"
+      ],
+      "pros": [
+        "Automates knowledge work, not just app plumbing",
+        "Genuinely useful inbox and meeting routines",
+        "30% first-year affiliate commission",
+        "Works inside Slack where you already are"
+      ],
+      "cons": [
+        "Credit costs rise quickly with heavy use",
+        "Young product with occasional rough edges",
+        "Free credits expire after 7 days",
+        "Less predictable than deterministic workflows"
+      ],
+      "alternatives": [
+        "zapier",
+        "make",
+        "notion"
+      ],
+      "alternative_to": [
+        "Motion",
+        "Reclaim.ai"
+      ],
+      "affiliate": {
+        "status": "active",
+        "details": "30% commission for the first year and 15% for the second year through PartnerStack; a separate creator program pays per post",
+        "program": "PartnerStack",
+        "url": "https://market.partnerstack.com/page/lindy"
+      },
+      "faq": [
+        {
+          "q": "What can Lindy actually automate?",
+          "a": "Its strongest routines are inbox management, meeting notes and follow-ups, daily briefs, and scheduled reports. It can also call tools without APIs through computer use, though those flows need more supervision."
+        },
+        {
+          "q": "How do Lindy credits work?",
+          "a": "Credits are consumed by model calls and tool runs rather than by seat. Every active user in a workspace is billed from $29.99/month for 3,000 credits, and unused credits can be topped up at $10 per 1,000."
+        }
+      ],
+      "source": "https://www.lindy.ai/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "notion",
+      "name": "Notion",
+      "category": "knowledge-docs",
+      "tagline": "Docs, databases, and a wiki in one place",
+      "website": "https://www.notion.com",
+      "score": 4.6,
+      "badge": "Editor's pick",
+      "featured": true,
+      "best_for": "Solo founders who want one workspace for notes, projects, and clients",
+      "summary": "Notion combines documents, databases, and wikis, and now includes AI agents on paid plans. The free plan is generous for one person; Plus is $10 per seat per month billed yearly and Business $20. It is the most flexible home base for a one-person business.",
+      "overview": "Notion's strength is that it can become whatever system you need — a content calendar, a CRM, a client portal, a knowledge base — without buying five tools. That flexibility is also its failure mode: an empty Notion invites over-building, and a heavily relational workspace slows down. For a solo founder the right approach is a small number of well-chosen databases and a weekly review. Business adds Notion Agent and the Notetaker, which is where the AI value now sits.",
+      "pricing_model": "Freemium, per seat",
+      "free_tier": true,
+      "free_tier_detail": "Free for individuals: unlimited pages for personal use, 5MB file uploads, limited block history, trial of Notion AI, basic forms and sites.",
+      "entry_price": "$10/seat/mo",
+      "price_note": "Plus $10 per seat/month billed yearly ($12 monthly); Business $20 ($24) with Notion Agent, Notetaker, SSO, and 1,500 standard AI credits; Enterprise custom.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "seat/month",
+          "note": "Personal use, limited history, 5MB uploads, AI trial"
+        },
+        {
+          "name": "Plus",
+          "price": "$10",
+          "period": "seat/month",
+          "note": "Unlimited blocks for teams, 5GB uploads, custom sites and forms, charts"
+        },
+        {
+          "name": "Business",
+          "price": "$20",
+          "period": "seat/month",
+          "note": "Notion Agent, Notetaker, SSO, 1,500 AI credits, advanced permissions"
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "period": "",
+          "note": "SCIM, audit log, advanced security, zero data retention"
+        }
+      ],
+      "features": [
+        "Documents, databases, and wikis",
+        "Relational databases with views and formulas",
+        "Notion AI and custom agents (Business)",
+        "Notion Notetaker for meetings",
+        "Public sites and forms",
+        "API and integrations"
+      ],
+      "pros": [
+        "One tool can replace several",
+        "Genuinely usable free plan for one person",
+        "Huge template and community ecosystem",
+        "AI agents and meeting notes on Business"
+      ],
+      "cons": [
+        "Easy to over-build and slow down",
+        "AI is gated to Business",
+        "Mobile app lags the desktop experience",
+        "Affiliate program is closed to new partners"
+      ],
+      "alternatives": [
+        "notebooklm",
+        "granola",
+        "otter-ai"
+      ],
+      "alternative_to": [
+        "Obsidian",
+        "Coda",
+        "Evernote"
+      ],
+      "affiliate": {
+        "status": "paused",
+        "details": "Up to $50 per activated signup plus 20% of first-year revenue, 180-day cookie, via PartnerStack. Not accepting new affiliates as of November 2026.",
+        "program": "PartnerStack",
+        "url": "https://www.notion.com/affiliates"
+      },
+      "faq": [
+        {
+          "q": "Is Notion free for a solo business?",
+          "a": "The Free plan covers personal use with unlimited pages and limited history, and it is enough to run a one-person business. Paid Plus adds team features, larger uploads, and custom sites; Business is needed for Notion Agent and the Notetaker."
+        },
+        {
+          "q": "Can Notion replace a CRM?",
+          "a": "For a solo founder, yes: a database with stages, next actions, and a last-contact date covers most needs. It stops scaling when you need email sync, sequences, or reporting at team level, which is when Apollo or HubSpot make sense."
+        }
+      ],
+      "source": "https://www.notion.com/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "notebooklm",
+      "name": "NotebookLM",
+      "category": "knowledge-docs",
+      "tagline": "Research answers grounded in your own sources",
+      "website": "https://notebooklm.google.com",
+      "score": 4.7,
+      "badge": "Best free tool",
+      "best_for": "Founders doing research they need to trust",
+      "summary": "NotebookLM (now branded Gemini Notebook in Google's AI plans) answers questions only from documents you upload, with citations, and produces audio overviews and study aids. It is free with a Google account and gets 4x higher limits in Google AI Pro at $19.99/month. It is the best free research tool available.",
+      "overview": "NotebookLM's constraint is its value: it will not wander beyond your sources, so every answer can be traced to a page you supplied. For a solo founder that means competitor teardowns, long PDFs, and call transcripts become searchable intelligence rather than a folder you never reopen. Audio Overviews turn a stack of research into a listenable briefing, which is oddly useful on a commute. Limits are on notebooks and sources per notebook rather than on time, and the free tier is enough for most individuals.",
+      "pricing_model": "Free, with higher limits in Google AI plans",
+      "free_tier": true,
+      "free_tier_detail": "Free with a Google account: 100 notebooks, 50 sources per notebook, standard usage limits that refresh every 5 hours.",
+      "entry_price": "$0",
+      "price_note": "NotebookLM is free with a Google account. Higher limits come with Google AI Plus, Pro ($19.99/month, 4x limits, 300 sources per notebook), or Ultra ($99.99+/month).",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "",
+          "note": "100 notebooks, 50 sources each, standard limits"
+        },
+        {
+          "name": "Google AI Plus",
+          "price": "from $7.99",
+          "period": "month",
+          "note": "2x limits, 200 notebooks"
+        },
+        {
+          "name": "Google AI Pro",
+          "price": "$19.99",
+          "period": "month",
+          "note": "4x limits, 500 notebooks, 300 sources per notebook, 5TB storage"
+        },
+        {
+          "name": "Google AI Ultra",
+          "price": "from $99.99",
+          "period": "month",
+          "note": "Highest limits, 500 sources, priority access"
+        }
+      ],
+      "features": [
+        "Answers grounded in uploaded sources with citations",
+        "Audio Overviews as a podcast-style briefing",
+        "Mind maps, study guides, and briefings",
+        "PDF, Docs, Slides, URLs, and YouTube sources",
+        "Notebook sharing and collaboration",
+        "Custom chat and analytics"
+      ],
+      "pros": [
+        "Free and genuinely useful without a card",
+        "Every answer cites the source passage",
+        "Audio and video overviews save reading time",
+        "Handles long PDFs and research sets well"
+      ],
+      "cons": [
+        "No team workspace or workflow automation",
+        "Limits on sources per notebook",
+        "Answers are only as good as the sources",
+        "Branding has shifted to Gemini Notebook in Google plans"
+      ],
+      "alternatives": [
+        "notion",
+        "granola",
+        "otter-ai"
+      ],
+      "alternative_to": [
+        "Notion AI",
+        "Elicit",
+        "ChatPDF"
+      ],
+      "affiliate": {
+        "status": "none",
+        "details": "Google does not operate an affiliate program for NotebookLM or Google AI plans.",
+        "program": "None",
+        "url": "https://support.google.com/gemininotebook/answer/16213268"
+      },
+      "faq": [
+        {
+          "q": "Is NotebookLM free?",
+          "a": "Yes. A Google account gives you 100 notebooks and 50 sources per notebook with standard usage limits, and higher limits come with Google AI Plus, Pro, or Ultra subscriptions."
+        },
+        {
+          "q": "Does NotebookLM use my documents for training?",
+          "a": "Google states that content you upload is not used to train its foundation models; it is processed to answer in that notebook. Check the current Workspace or consumer terms for your account type before uploading sensitive client material."
+        }
+      ],
+      "source": "https://support.google.com/gemininotebook/answer/16213268",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "otter-ai",
+      "name": "Otter.ai",
+      "category": "knowledge-docs",
+      "tagline": "Meeting transcripts and AI meeting search",
+      "website": "https://otter.ai",
+      "score": 4.3,
+      "best_for": "Founders who live in Zoom, Meet, and Teams calls",
+      "summary": "Otter joins meetings, transcribes them live, and lets you chat across everything you have discussed. Free includes 300 transcription minutes a month; Pro is $16.99/month and Business $30. It is the most complete meeting-memory tool for a solo operator.",
+      "overview": "Otter is the veteran of AI meeting notes, and its advantage is coverage: live transcription across Zoom, Meet, and Teams, speaker identification, searchable history, and an AI chat that can answer across meetings. It also exposes an MCP server so assistants can query your meeting record. Accuracy is good in clear English and weaker with accents, cross-talk, or Korean-English mixes, and the free tier's minute cap and three lifetime file imports push regular users to Pro quickly.",
+      "pricing_model": "Freemium, minute-based",
+      "free_tier": true,
+      "free_tier_detail": "Basic: 300 transcription minutes per month, 30 minutes per meeting, 3 lifetime file imports, AI chat across meetings.",
+      "entry_price": "$16.99/mo",
+      "price_note": "Pro $16.99/month ($8.49/month billed yearly) with 1,200 minutes; Business $30/month ($24 yearly) with unlimited meetings and 4-hour sessions.",
+      "plans": [
+        {
+          "name": "Basic",
+          "price": "$0",
+          "period": "month",
+          "note": "300 minutes/month, 30 min per meeting, 3 lifetime imports"
+        },
+        {
+          "name": "Pro",
+          "price": "$16.99",
+          "period": "month",
+          "note": "1,200 minutes/month, 90 min per meeting, 10 imports, advanced templates"
+        },
+        {
+          "name": "Business",
+          "price": "$30",
+          "period": "month",
+          "note": "Unlimited meetings, 4-hour sessions, custom workflows, admin analytics"
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "period": "",
+          "note": "SSO, SCIM, HIPAA add-on, API and webhooks"
+        }
+      ],
+      "features": [
+        "Live transcription with speaker identification",
+        "AI chat across meetings",
+        "Automatic summaries and action items",
+        "Zoom, Meet, and Teams integration",
+        "Otter MCP server",
+        "Audio and video import for analysis"
+      ],
+      "pros": [
+        "Reliable live transcription and searchable history",
+        "AI chat across all past meetings",
+        "MCP access for assistants",
+        "Free tier to test accuracy on your own calls"
+      ],
+      "cons": [
+        "300-minute free cap and 3 lifetime imports",
+        "Accuracy drops with accents and cross-talk",
+        "Bot must join the call unless you record locally",
+        "No open affiliate rate, only a partner application"
+      ],
+      "alternatives": [
+        "granola",
+        "notebooklm",
+        "descript"
+      ],
+      "alternative_to": [
+        "Fireflies.ai",
+        "Fathom",
+        "tl;dv"
+      ],
+      "affiliate": {
+        "status": "partner-program",
+        "details": "Referral and affiliate partners are accepted through the partner program; incentives are agreed per approved opportunity, with no public rate.",
+        "program": "In-house partner program",
+        "url": "https://otter.ai/partner-program"
+      },
+      "faq": [
+        {
+          "q": "How many free minutes does Otter give?",
+          "a": "300 transcription minutes per month on the Basic plan, with a 30-minute cap per meeting and three lifetime audio or video file imports."
+        },
+        {
+          "q": "Does Otter work with Korean?",
+          "a": "Otter supports multiple languages but is strongest in English. Korean accuracy in mixed-language meetings is noticeably lower, so test a real call before relying on it for client records."
+        }
+      ],
+      "source": "https://otter.ai/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "granola",
+      "name": "Granola",
+      "category": "knowledge-docs",
+      "tagline": "Meeting notes that combine AI with your own words",
+      "website": "https://www.granola.ai",
+      "score": 4.6,
+      "badge": "Editor's pick",
+      "featured": true,
+      "best_for": "Founders who take notes themselves and want them enhanced",
+      "summary": "Granola transcribes your meetings locally and merges the AI summary with notes you type, without a bot joining the call. Basic is free with limited history; Business is $14 per user per month. It is the best-liked meeting notes app among founders for a reason: the output reads like you wrote it.",
+      "overview": "Granola takes a different approach from Otter: instead of a bot in the meeting, it captures system audio on your machine and enhances the sparse notes you type while listening. The result is closer to how a good chief of staff would write up a call, and because there is no visible bot, clients do not react to being recorded. It is desktop-first, the free plan keeps only limited history, and team features sit on paid plans, but for an individual the note quality is the best in this category.",
+      "pricing_model": "Freemium, per user",
+      "free_tier": true,
+      "free_tier_detail": "Basic: AI meeting notes, limited meeting history, AI chat across meetings, templates, voice typing, multi-language support.",
+      "entry_price": "$14/user/mo",
+      "price_note": "Business $14 per user/month with unlimited notes and history, advanced models, CRM integrations, MCP, and API. Enterprise $35 per user/month adds SSO and admin controls.",
+      "plans": [
+        {
+          "name": "Basic",
+          "price": "$0",
+          "period": "user/month",
+          "note": "AI notes, limited history, templates, voice typing"
+        },
+        {
+          "name": "Business",
+          "price": "$14",
+          "period": "user/month",
+          "note": "Unlimited notes and history, advanced models, integrations, MCP, API"
+        },
+        {
+          "name": "Enterprise",
+          "price": "$35",
+          "period": "user/month",
+          "note": "SSO, admin controls, org-wide retention and training opt-out"
+        }
+      ],
+      "features": [
+        "Bot-free meeting capture from system audio",
+        "AI notes blended with your typed notes",
+        "Custom note templates by meeting type",
+        "AI chat across meetings",
+        "CRM and Notion integrations (Business)",
+        "MCP integration and API"
+      ],
+      "pros": [
+        "Best note quality in this comparison",
+        "No bot joins the call",
+        "Works across Zoom, Meet, and Teams",
+        "Affiliate pays $20 per verified user"
+      ],
+      "cons": [
+        "Desktop-first experience",
+        "Free plan keeps limited history",
+        "Per-seat pricing with no free team tier",
+        "Requires a local recording permission"
+      ],
+      "alternatives": [
+        "otter-ai",
+        "notebooklm",
+        "notion"
+      ],
+      "alternative_to": [
+        "Otter.ai",
+        "Fireflies.ai",
+        "Fathom"
+      ],
+      "affiliate": {
+        "status": "active",
+        "details": "$20 per verified user who completes a valid meeting; new users get their first paid month free",
+        "program": "Dub Partners",
+        "url": "https://partners.dub.co/granola"
+      },
+      "faq": [
+        {
+          "q": "Does Granola join my calls as a bot?",
+          "a": "No. Granola captures your device audio, so participants do not see a recording bot. You still need consent to record where local law requires it."
+        },
+        {
+          "q": "Is Granola free?",
+          "a": "The Basic plan is free and includes AI notes and templates, but meeting history is limited. Unlimited notes and history require Business at $14 per user per month."
+        }
+      ],
+      "source": "https://www.granola.ai/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "hubspot",
+      "name": "HubSpot",
+      "category": "sales-support",
+      "tagline": "A free CRM that grows with you",
+      "website": "https://www.hubspot.com",
+      "score": 4.4,
+      "best_for": "Founders who want a real CRM without paying on day one",
+      "summary": "HubSpot's free CRM covers contacts, deals, and pipelines for up to two users, and Sales Hub Starter lists at $20 per seat per month. Professional and Enterprise add sequences, forecasting, and onboarding fees. It is the safest long-term CRM choice for a solo business that expects to hire.",
+      "overview": "HubSpot's free CRM is not a demo: contacts, companies, deals, tasks, and a pipeline all work, with no time limit, for two users. That makes it the default starting point for a founder who needs structure before revenue. The pricing curve is the concern, because Professional jumps to around $90-100 per seat plus a $1,500 onboarding fee, and contact-based marketing pricing adds up. For a one-person company, free plus a cheap prospecting tool covers most of the value.",
+      "pricing_model": "Freemium with hub-based pricing",
+      "free_tier": true,
+      "free_tier_detail": "Free CRM: up to 2 users, 1,000 contacts, deals and pipeline, live chat, meeting links, HubSpot branding on customer-facing assets.",
+      "entry_price": "$20/seat/mo",
+      "price_note": "Sales Hub Starter lists at $20 per seat/month (promotional $10 monthly or $7 billed yearly for new customers). Professional is about $100/month ($90 billed yearly) plus $1,500 onboarding; Enterprise from $150.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "",
+          "note": "2 users, 1,000 contacts, deals, live chat, meeting links"
+        },
+        {
+          "name": "Starter",
+          "price": "$20",
+          "period": "seat/month",
+          "note": "No branding, higher limits, automation, reporting, email support"
+        },
+        {
+          "name": "Professional",
+          "price": "from $90",
+          "period": "seat/month",
+          "note": "Sequences, forecasting, call recording, custom reporting, $1,500 onboarding"
+        },
+        {
+          "name": "Enterprise",
+          "price": "from $150",
+          "period": "seat/month",
+          "note": "Custom objects, advanced permissions, predictive lead scoring"
+        }
+      ],
+      "features": [
+        "Free CRM with deals and pipelines",
+        "Email tracking and meeting scheduling",
+        "Marketing, sales, and service hubs",
+        "Automation and sequences on paid plans",
+        "Reporting dashboards",
+        "1,800+ app marketplace integrations"
+      ],
+      "pros": [
+        "Free CRM that is actually usable",
+        "Clear upgrade path as the business grows",
+        "Huge integration and agency ecosystem",
+        "30% recurring affiliate commission for a year"
+      ],
+      "cons": [
+        "Steep price jump at Professional",
+        "Onboarding fees on higher tiers",
+        "Contact-based pricing can surprise you",
+        "Many features live in separate hubs"
+      ],
+      "alternatives": [
+        "apollo-io",
+        "tidio",
+        "intercom"
+      ],
+      "alternative_to": [
+        "Pipedrive",
+        "Zoho CRM",
+        "Salesforce"
+      ],
+      "affiliate": {
+        "status": "active",
+        "details": "30% recurring commission for up to 12 months, 180-day cookie, tiered by monthly signups",
+        "program": "In-house",
+        "url": "https://www.hubspot.com/partners/affiliates"
+      },
+      "faq": [
+        {
+          "q": "Is HubSpot's free CRM really free?",
+          "a": "Yes, with no time limit: two users, 1,000 contacts, deals, tasks, live chat, and meeting links. HubSpot branding appears on customer-facing assets, and automation is limited to simple actions."
+        },
+        {
+          "q": "Do I need Sales Hub Professional as a solo founder?",
+          "a": "Rarely. Professional adds sequences, forecasting, and call recording, but it also adds a $1,500 onboarding fee and roughly $90-100 per seat. Most solo businesses stay on free or Starter until they hire a salesperson."
+        }
+      ],
+      "source": "https://www.hubspot.com/products/sales",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "apollo-io",
+      "name": "Apollo.io",
+      "category": "sales-support",
+      "tagline": "Contact data and outbound sequences in one",
+      "website": "https://www.apollo.io",
+      "score": 4.3,
+      "best_for": "Founders running outbound without an SDR",
+      "summary": "Apollo combines a large B2B contact database with email sequencing, a dialer, and intent data. Free includes limited credits; Basic is $49 per seat per month billed yearly and Professional $79. It is the cheapest route to a working outbound machine.",
+      "overview": "Apollo's pitch is that one subscription replaces a data vendor, a sequencing tool, and a dialer. For a solo founder testing outbound, that is exactly right: search by title and industry, verify emails, push a sequence, and see replies in one place. Data quality varies by region and seniority, and deliverability depends on warming your domain, so the tool is a starting point rather than a guarantee. Credits are pooled and expire each cycle, which rewards focused campaigns over broad spraying.",
+      "pricing_model": "Freemium, per seat with credits",
+      "free_tier": true,
+      "free_tier_detail": "Free plan: limited monthly credits, basic filters, 2 sequences, and 1 meeting event — enough to test data quality.",
+      "entry_price": "$49/seat/mo",
+      "price_note": "Basic $49 per seat/month billed yearly ($65 monthly), Professional $79 ($99), Organization $119 ($149, minimum 3 seats). Annual billing saves about 24%.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "",
+          "note": "Limited credits, basic filters, 2 sequences"
+        },
+        {
+          "name": "Basic",
+          "price": "$49",
+          "period": "seat/month",
+          "note": "Unlimited sequences, email warmup, CRM integrations, US dialer"
+        },
+        {
+          "name": "Professional",
+          "price": "$79",
+          "period": "seat/month",
+          "note": "A/Z testing, AI lead scoring, more call recording"
+        },
+        {
+          "name": "Organization",
+          "price": "$119",
+          "period": "seat/month",
+          "note": "12 intent topics, higher credits, 3-seat minimum"
+        }
+      ],
+      "features": [
+        "B2B contact and company database",
+        "Email sequencing and warmup",
+        "Dialer and call recording",
+        "Intent data and lead scoring",
+        "CRM enrichment and sync",
+        "Chrome extension for LinkedIn"
+      ],
+      "pros": [
+        "Data plus sequencing for one price",
+        "Free tier exposes real data quality",
+        "15-20% affiliate commission for 12 months",
+        "Fast to first campaign"
+      ],
+      "cons": [
+        "Contact accuracy varies by region",
+        "Credits expire each cycle",
+        "Annual commitment for the best price",
+        "Deliverability still requires your own setup"
+      ],
+      "alternatives": [
+        "hubspot",
+        "tidio",
+        "intercom"
+      ],
+      "alternative_to": [
+        "ZoomInfo",
+        "Lusha",
+        "Hunter.io"
+      ],
+      "affiliate": {
+        "status": "active",
+        "details": "15% of revenue for monthly plans and 20% for annual plans, for the first 12 months; 90-day cookie",
+        "program": "PartnerStack",
+        "url": "https://www.apollo.io/terms/affiliate-partner-program"
+      },
+      "faq": [
+        {
+          "q": "How many free credits does Apollo give?",
+          "a": "The Free plan includes a small annual credit allowance for contact and email lookups, enough to evaluate data quality. Real outbound needs a paid plan, where credits are pooled across the team."
+        },
+        {
+          "q": "Is Apollo's data accurate?",
+          "a": "Accuracy is high for US tech and mid-market contacts and weaker for niche industries and non-English markets. Always verify emails before sending at volume, and expect bounced addresses in any large list."
+        }
+      ],
+      "source": "https://www.apollo.io/pricing",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "tidio",
+      "name": "Tidio",
+      "category": "sales-support",
+      "tagline": "Live chat and AI support for small stores",
+      "website": "https://www.tidio.com",
+      "score": 4.3,
+      "best_for": "Ecommerce founders who need support without a team",
+      "summary": "Tidio combines live chat, a helpdesk, Flows automation, and the Lyro AI agent, priced by conversations rather than seats. Free covers 50 conversations a month with up to 10 seats; Starter is $29/month, or $39 with Lyro. It is the best value support tool for a small store.",
+      "overview": "Tidio is built for the shop owner who is also the support team. Conversations are billed, not seats, so adding an occasional helper costs nothing, and Lyro answers routine questions from your help centre before handing over to a human. Flows handle proactive messages and lead capture. The ceiling is complexity: deep routing, multilingual knowledge bases, and enterprise reporting live on Intercom's side of the market, and Lyro's answer quality depends on how well your help content is written.",
+      "pricing_model": "Freemium, priced by conversations",
+      "free_tier": true,
+      "free_tier_detail": "Free: 50 human conversations a month, 100 Flows visitors, up to 10 seats, plus a one-time 50 Lyro AI conversations that do not renew.",
+      "entry_price": "$29/mo",
+      "price_note": "Starter (human only, 100 conversations) $29/month or $24/month billed yearly; Starter with Lyro (50 conversations) $39/month or $33/yearly. Growth from $49/month.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "month",
+          "note": "50 conversations, 10 seats, 100 Flows visitors, 50 one-time Lyro chats"
+        },
+        {
+          "name": "Starter",
+          "price": "$29",
+          "period": "month",
+          "note": "100 conversations, live chat, ticketing, social channels, basic analytics"
+        },
+        {
+          "name": "Starter + Lyro",
+          "price": "$39",
+          "period": "month",
+          "note": "50 conversations handled by AI or team, Lyro for chat and email"
+        },
+        {
+          "name": "Growth",
+          "price": "from $49",
+          "period": "month",
+          "note": "200+ conversations, advanced analytics, routing, Shopify actions"
+        }
+      ],
+      "features": [
+        "Live chat, ticketing, and social channels",
+        "Lyro AI agent with human handoff",
+        "Flows for proactive messages and lead capture",
+        "Shopify and WooCommerce integrations",
+        "Product recommendations in chat",
+        "Help center and knowledge-based answers"
+      ],
+      "pros": [
+        "No seat fees on Free, Starter, or Growth",
+        "Permanent free plan with 10 seats",
+        "Lyro resolves routine questions automatically",
+        "Up to 25% affiliate commission"
+      ],
+      "cons": [
+        "Conversation caps are low on cheap plans",
+        "Lyro needs good help content to perform",
+        "Advanced reporting limited below Growth",
+        "Less suited to complex B2B support"
+      ],
+      "alternatives": [
+        "intercom",
+        "hubspot",
+        "apollo-io"
+      ],
+      "alternative_to": [
+        "Intercom",
+        "Crisp",
+        "Freshchat"
+      ],
+      "affiliate": {
+        "status": "active",
+        "details": "Up to 25% commission paid monthly through PartnerStack, 30-day cookie, $50 minimum payout",
+        "program": "PartnerStack",
+        "url": "https://www.tidio.com/partners/affiliate/"
+      },
+      "faq": [
+        {
+          "q": "Is Tidio free?",
+          "a": "Yes, with 50 conversations a month, up to 10 seats, and 100 Flows visitors. You also get 50 Lyro AI conversations once, which do not renew, so it is best treated as a trial of the AI."
+        },
+        {
+          "q": "How does Tidio compare with Intercom on price?",
+          "a": "Tidio starts at $29/month for 100 human conversations with up to 10 seats, while Intercom's Essential plan starts around $29 per seat per month plus $0.99 per Fin outcome. For a small store, Tidio is usually several times cheaper."
+        }
+      ],
+      "source": "https://www.tidio.com/pricing/",
+      "verified": "2026-12-02"
+    },
+    {
+      "slug": "intercom",
+      "name": "Intercom",
+      "category": "sales-support",
+      "tagline": "Support at scale with an AI agent that resolves tickets",
+      "website": "https://www.intercom.com",
+      "score": 4.5,
+      "best_for": "Founders whose product experience depends on support quality",
+      "summary": "Intercom pairs a mature helpdesk with Fin, an AI agent that resolves a large share of conversations, priced per seat plus $0.99 per resolution. Essential lists at $29 per seat per month with a 14-day trial and no free plan. It is the premium option, justified when support volume is high and self-service matters.",
+      "overview": "Intercom's differentiator is Fin, the AI agent that answers from your help content and hands off when it cannot. At $0.99 per outcome, the economics work out in your favour if Fin resolves tickets a human would otherwise take, which is why the company sells the outcome rather than the seat. The platform itself is strong: shared inbox, workflows, multilingual help centre, and reporting. For a solo founder, the risk is paying for enterprise machinery before there is enough volume to amortize it.",
+      "pricing_model": "Per seat plus per AI outcome",
+      "free_tier": false,
+      "free_tier_detail": "No free plan. A 14-day cardless trial is available.",
+      "entry_price": "$29/seat/mo",
+      "price_note": "Essential $29 per seat/month (promotional $19 for new customers), Advanced $85, Expert $132. Fin adds $0.99 per resolved outcome.",
+      "plans": [
+        {
+          "name": "Essential",
+          "price": "$29",
+          "period": "seat/month",
+          "note": "Messenger, shared inbox, ticketing, help center, basic automation"
+        },
+        {
+          "name": "Advanced",
+          "price": "$85",
+          "period": "seat/month",
+          "note": "Workflow builder, multiple inboxes, round robin, 20 free Lite seats"
+        },
+        {
+          "name": "Expert",
+          "price": "$132",
+          "period": "seat/month",
+          "note": "SSO, HIPAA, SLAs, multibrand, 50 free Lite seats"
+        },
+        {
+          "name": "Fin AI Agent",
+          "price": "$0.99",
+          "period": "outcome",
+          "note": "Per resolved conversation; also works with other helpdesks"
+        }
+      ],
+      "features": [
+        "Shared inbox and ticketing",
+        "Fin AI agent with human handoff",
+        "Workflow automation builder",
+        "Multilingual help center",
+        "Messenger and omnichannel support",
+        "Reporting and SLA management"
+      ],
+      "pros": [
+        "Best-in-class AI resolution with clear per-outcome pricing",
+        "Mature automation and routing",
+        "Fin can be used with other helpdesks",
+        "Strong reporting and admin controls"
+      ],
+      "cons": [
+        "No free plan",
+        "Seat plus outcome pricing adds up",
+        "Overkill before you have support volume",
+        "No open affiliate program"
+      ],
+      "alternatives": [
+        "tidio",
+        "hubspot",
+        "apollo-io"
+      ],
+      "alternative_to": [
+        "Zendesk",
+        "Freshdesk",
+        "Tidio"
+      ],
+      "affiliate": {
+        "status": "none",
+        "details": "No open affiliate program. Existing customers can earn $250 in account credit per referral, capped at $1,250 lifetime.",
+        "program": "Customer referral credits",
+        "url": "https://www.intercom.com/legal/terms-and-policies/referral-program"
+      },
+      "faq": [
+        {
+          "q": "What does Fin cost?",
+          "a": "$0.99 per resolved conversation, on top of your helpdesk seats. You are charged when Fin resolves an issue, not for every conversation it touches."
+        },
+        {
+          "q": "Is there a free Intercom plan?",
+          "a": "No. Intercom offers a 14-day cardless free trial, after which you must choose a paid plan. For a free option, Tidio's free tier or HubSpot's free chat are better starting points."
+        }
+      ],
+      "source": "https://www.intercom.com/pricing",
+      "verified": "2026-12-02"
+    }
+  ],
+  "alternatives_pages": [
+    {
+      "slug": "notion-alternatives",
+      "target": "notion",
+      "title": "Notion Alternatives for Solo Founders (2026)",
+      "intro": "Notion is the default workspace for a one-person business, but it is not the only sensible one. It slows down when a workspace becomes a heavily relational database, its AI features sit behind the Business plan, and some founders only need one piece of it: notes, meeting memory, or research. The three alternatives below cover those needs with less setup, and each has a free tier you can test this week.",
+      "why": "Most people searching for Notion alternatives are not trying to replace all of Notion. They want faster notes, an AI assistant that remembers meetings, or a place to think through research without building a database. Choose by the job you actually do, not by the feature checklist.",
+      "picks": [
+        "granola",
+        "notebooklm",
+        "otter-ai"
+      ],
+      "also_consider": [
+        {
+          "name": "Obsidian",
+          "note": "Local-first Markdown notes with a plugin ecosystem; free for personal use, with paid sync."
+        },
+        {
+          "name": "Coda",
+          "note": "Docs and tables with stronger formulas; free tier, paid from about $10 per seat per month."
+        },
+        {
+          "name": "AppFlowy",
+          "note": "Open-source Notion-like workspace you can self-host."
+        }
+      ],
+      "verdict": "If you write and organize, stay with Notion or move to Obsidian. If the real gap is remembering what was decided, Granola or Otter closes it faster than any workspace rebuild. If the job is research, NotebookLM answers from your own sources with citations and costs nothing.",
+      "faq": [
+        {
+          "q": "What is the best free Notion alternative?",
+          "a": "NotebookLM is the strongest free option for research and Granola's Basic plan for meeting notes, though its history is limited. Obsidian is free if you want local Markdown files rather than a hosted workspace."
+        },
+        {
+          "q": "Is Notion good enough for a solo founder?",
+          "a": "Yes. Its free plan covers personal use, and Plus at $10 per seat per month adds team features. The main reasons to leave are speed at scale and the Business requirement for Notion AI."
+        },
+        {
+          "q": "Can I migrate from Notion easily?",
+          "a": "Notion exports to Markdown and CSV, which imports cleanly into Obsidian and reasonably into Coda and AppFlowy. Database relations and views do not survive the move intact, so plan a rebuild."
+        }
+      ]
+    },
+    {
+      "slug": "zapier-alternatives",
+      "target": "zapier",
+      "title": "Zapier Alternatives: Cheaper Automation for Solo Founders (2026)",
+      "intro": "Zapier is the safest automation tool, and also the most expensive per task once you pass a few thousand runs. The alternatives below trade some integration coverage for lower cost, more control, or AI-native workflows. Two of them beat Zapier on price at almost any volume; one replaces the concept of a workflow entirely.",
+      "why": "Zapier's free plan allows only two-step Zaps, and its task pricing climbs quickly with loops. If your automations are simple and few, the free tier is fine. If they run daily, involve branching, or process lists, the price gap against Make or n8n is large enough to justify learning a new builder.",
+      "picks": [
+        "make",
+        "n8n",
+        "lindy"
+      ],
+      "also_consider": [
+        {
+          "name": "Pabbly Connect",
+          "note": "Flat monthly pricing with unlimited tasks on most plans; narrower integration list."
+        },
+        {
+          "name": "Activepieces",
+          "note": "Open-source automation you can self-host, with an AI-friendly node model."
+        },
+        {
+          "name": "Microsoft Power Automate",
+          "note": "Included with many Microsoft 365 plans; best if you already live in that ecosystem."
+        }
+      ],
+      "verdict": "Make is the easiest switch for a non-technical founder and usually cuts cost by more than half. n8n is the right move if you can run a Docker container, because self-hosting removes metering altogether. Keep Zapier if a critical integration exists only there or if you value not thinking about your automations at all.",
+      "faq": [
+        {
+          "q": "What is the cheapest Zapier alternative?",
+          "a": "Self-hosted n8n is free apart from server cost, with unlimited executions. Among hosted plans, Make's Core tier at roughly $9-12 per month for 10,000 credits is the cheapest credible option."
+        },
+        {
+          "q": "Can I move my Zaps to Make or n8n?",
+          "a": "Not automatically. Zapier does not export workflows, so you rebuild them scenario by scenario. Most simple Zaps take ten to fifteen minutes each, and complex ones with filters and paths take longer."
+        },
+        {
+          "q": "Does Zapier still make sense for a solo founder?",
+          "a": "Yes if reliability and app coverage matter more than cost, or if you use AI agents that need Zapier's MCP runtime. Its free tier is also the fastest way to test whether an integration works at all."
+        }
+      ]
+    },
+    {
+      "slug": "make-alternatives",
+      "target": "make",
+      "title": "Make Alternatives for Solo Founders (2026)",
+      "intro": "Make is the value pick for visual automation, but its credit accounting and steeper learning curve send plenty of founders looking elsewhere. The alternatives here cover the two directions you might go: simpler and more reliable, or cheaper and self-hosted. One is a different category altogether and is included because it often replaces the workflow you were about to build.",
+      "why": "Make's pricing differs by country and its credits are consumed by every module, which makes costs hard to forecast. If you spend more time debugging scenarios than building them, a simpler tool is cheaper in real terms even at a higher sticker price.",
+      "picks": [
+        "zapier",
+        "n8n",
+        "lindy"
+      ],
+      "also_consider": [
+        {
+          "name": "Pabbly Connect",
+          "note": "Flat-rate pricing with unlimited tasks; simpler builder, smaller integration library."
+        },
+        {
+          "name": "Activepieces",
+          "note": "Open-source and self-hostable with a growing piece library."
+        },
+        {
+          "name": "Power Automate",
+          "note": "Free with many Microsoft 365 subscriptions and strong Office integration."
+        }
+      ],
+      "verdict": "Move to Zapier if reliability and breadth are worth the premium. Move to n8n if you want unlimited runs and can host it. Consider Lindy if the automation you need is really an assistant doing email and meetings rather than apps exchanging data.",
+      "faq": [
+        {
+          "q": "Is Zapier easier than Make?",
+          "a": "Yes. Zapier's linear step-by-step model has a shallower learning curve than Make's map-based scenario builder. The trade-off is higher cost per operation and less complex logic."
+        },
+        {
+          "q": "Is n8n cheaper than Make?",
+          "a": "Self-hosted n8n is free and unmetered, so it is cheaper at any meaningful volume. n8n Cloud starts at €20 per month, which is comparable to Make's Core plan but includes unlimited users."
+        },
+        {
+          "q": "Do Make credits expire?",
+          "a": "Plan credits end with your billing term, and purchased extra credits expire after one month on monthly billing or at the end of the year on annual Pro and Teams plans."
+        }
+      ]
+    },
+    {
+      "slug": "jasper-alternatives",
+      "target": "jasper",
+      "title": "Jasper Alternatives: AI Writing That Fits a Solo Budget (2026)",
+      "intro": "Jasper is priced for marketing teams: $69 per month on a monthly plan, per seat, with no free tier. A solo founder usually needs two things instead — a cheaper way to draft, and a way to know whether the draft can rank. The alternatives below split that job between SEO-focused tools and research assistants, and cost less together than one Jasper seat.",
+      "why": "The honest comparison is not Jasper versus another AI writer, but Jasper versus a general assistant plus an SEO tool. If brand consistency across many assets is the requirement, Jasper earns its price. If the requirement is publishing articles that rank, the SEO layer matters more than the prose model.",
+      "picks": [
+        "surfer-seo",
+        "semrush",
+        "ahrefs"
+      ],
+      "also_consider": [
+        {
+          "name": "Copy.ai",
+          "note": "Workflow-oriented AI writing with a free tier; cheaper entry than Jasper."
+        },
+        {
+          "name": "Writesonic",
+          "note": "SEO-oriented AI writer with article and brand-voice features at a lower price point."
+        },
+        {
+          "name": "ChatGPT or Claude",
+          "note": "General assistants that draft well for a fraction of the cost, without brand-voice tooling."
+        }
+      ],
+      "verdict": "Replace Jasper with Semrush or Ahrefs for demand research and Surfer for the writing workflow, and you will spend more per month but produce content that has a measurable chance of ranking. If your output is ads and landing pages rather than articles, a general assistant plus a brand guide is the cheapest good answer.",
+      "faq": [
+        {
+          "q": "What is the cheapest Jasper alternative?",
+          "a": "A general assistant such as ChatGPT or Claude is the cheapest way to draft, and both have free tiers. For SEO-specific writing, Surfer's Discovery plan at $49 per month is the least expensive tool here with a real optimization workflow."
+        },
+        {
+          "q": "Does Surfer SEO write the article for me?",
+          "a": "It can generate drafts and briefs, but its value is the scoring and SERP analysis around your draft. Expect to edit for accuracy and voice; optimized text that reads like a checklist does not rank well either."
+        },
+        {
+          "q": "Is Jasper better than ChatGPT for marketing?",
+          "a": "For consistency across a team, yes: brand voices, knowledge assets, and campaign workflows reduce re-prompting. For a solo founder producing a few pieces a week, the difference rarely justifies the price."
+        }
+      ]
+    },
+    {
+      "slug": "ahrefs-alternatives",
+      "target": "ahrefs",
+      "title": "Ahrefs Alternatives: SEO Tools Worth Paying For (2026)",
+      "intro": "Ahrefs has the best backlink data and no free account, and its Lite plan starts at $129 per month. For a solo founder, that is a lot of money for reports you may open twice a week. The alternatives here cover the two realistic substitutions: a broader platform with a lower entry point, and a content-production tool that includes the tracking you actually use.",
+      "why": "Ahrefs' price is justified when link data drives decisions, such as competitive analysis or digital PR. If your work is publishing articles and checking whether they rank, you are paying for a dataset you do not fully use. It also has no affiliate program, so directory sites and reviewers earn nothing from recommending it.",
+      "picks": [
+        "semrush",
+        "surfer-seo",
+        "jasper"
+      ],
+      "also_consider": [
+        {
+          "name": "Moz Pro",
+          "note": "Lower entry price with solid link and keyword data; smaller index than Ahrefs."
+        },
+        {
+          "name": "SE Ranking",
+          "note": "Affordable all-in-one with strong rank tracking and white-label reports."
+        },
+        {
+          "name": "Google Search Console",
+          "note": "Free first-party data on your own site; indispensable regardless of which paid tool you choose."
+        }
+      ],
+      "verdict": "Semrush is the closest like-for-like replacement and often cheaper at entry. If content is your only channel, Surfer plus Search Console covers optimization and AI visibility for less than half of Ahrefs Lite. Keep Ahrefs if backlink analysis or large-scale audits are core to your work.",
+      "faq": [
+        {
+          "q": "What is the best cheap Ahrefs alternative?",
+          "a": "Google Search Console is free and covers your own site's queries and pages. Among paid tools, Surfer's Discovery plan at $49 per month is the lowest-cost option with real tracking, and Semrush's SEO plan at $139 per month is the closest full replacement."
+        },
+        {
+          "q": "Does Ahrefs have a free trial?",
+          "a": "No traditional trial. Ahrefs offers free Webmaster Tools for verified sites and free keyword tools, and paid plans can be cancelled, but there is no free period for the full suite."
+        },
+        {
+          "q": "Is Semrush better than Ahrefs?",
+          "a": "Semrush is broader and cheaper at entry; Ahrefs has stronger backlink data and a cleaner interface. For most solo founders the decision comes down to price, which usually favours Semrush."
+        }
+      ]
+    },
+    {
+      "slug": "lovable-alternatives",
+      "target": "lovable",
+      "title": "Lovable Alternatives: Best AI App Builders Compared (2026)",
+      "intro": "Lovable is the fastest way to get a prompt-built app online, but it is not the best choice for every founder. Its credits run out during heavy iteration, complex logic eventually needs code, and the output is a React/Supabase stack you may not want to own. The alternatives below divide the job three ways: cleaner code export, better React output, and a no-code platform you can run for years.",
+      "why": "The right alternative depends on what happens after the demo. If you will hand the app to a developer, choose the tool with the cleanest export. If you will maintain it yourself without code, choose the platform with durable visual logic. Lovable sits between those and is excellent at the first 80%.",
+      "picks": [
+        "bolt-new",
+        "v0",
+        "bubble"
+      ],
+      "also_consider": [
+        {
+          "name": "Replit",
+          "note": "Cloud IDE with an AI agent, hosting, and databases; stronger for developer-shaped work."
+        },
+        {
+          "name": "Softr",
+          "note": "Client portals and internal tools on top of Airtable or Google Sheets; no code, narrower scope."
+        },
+        {
+          "name": "Base44",
+          "note": "Prompt-to-app builder with built-in backend, now part of Wix."
+        }
+      ],
+      "verdict": "Choose Bolt.new if you want the code and a browser IDE. Choose v0 if you already build in React and need components rather than an app. Choose Bubble if the product must keep evolving for years without an engineer. Lovable remains the best first-hour experience of the four.",
+      "faq": [
+        {
+          "q": "Which Lovable alternative is best for non-technical founders?",
+          "a": "Bubble, if the app is long-term and needs durable logic; Lovable itself if you need speed. Bolt.new is friendlier than v0 but still expects you to read code eventually."
+        },
+        {
+          "q": "Can I export a Lovable app and host it elsewhere?",
+          "a": "Yes. Lovable can sync to GitHub, and the generated app is a standard React project on Supabase that you can run on any host, though you take over the database and deployment setup."
+        },
+        {
+          "q": "Are these AI app builders good enough for a paid product?",
+          "a": "For MVPs and small subscription products, yes. Payment flows, permissions, and edge cases usually need review by a developer before you take real money at scale."
+        }
+      ]
+    },
+    {
+      "slug": "bubble-alternatives",
+      "target": "bubble",
+      "title": "Bubble Alternatives: Faster, Cheaper No-Code App Builders (2026)",
+      "intro": "Bubble is the most capable no-code platform, and the least immediate. The learning curve is real, the free plan cannot publish, and workload-unit pricing is difficult to forecast. The alternatives here get you to a working app faster, with different trade-offs in code ownership and long-term maintainability.",
+      "why": "Founders leave Bubble for two reasons: they want a live app this week, or they want to stop paying for workload units. The first is solved by AI app builders; the second usually means owning the code. Neither is automatically better, but both are cheaper in the first month.",
+      "picks": [
+        "lovable",
+        "bolt-new",
+        "v0"
+      ],
+      "also_consider": [
+        {
+          "name": "Softr",
+          "note": "Portals and internal apps built on Airtable or Sheets; simplest for client-facing tools."
+        },
+        {
+          "name": "Glide",
+          "note": "Apps from spreadsheets with strong mobile output and a free tier."
+        },
+        {
+          "name": "FlutterFlow",
+          "note": "Visual mobile app builder that exports Flutter code."
+        }
+      ],
+      "verdict": "Lovable or Bolt get you live in an afternoon and leave you with code. Bubble remains the better bet if the app must support complex roles, backend workflows, and native mobile for years, and you would rather learn one visual tool than maintain a codebase.",
+      "faq": [
+        {
+          "q": "Is Bubble still worth it in 2026?",
+          "a": "Yes for durable no-code products with real logic and native mobile, especially if you plan to hire Bubble freelancers. It is less compelling for simple MVPs, where an AI builder gets you further in a day."
+        },
+        {
+          "q": "Which Bubble alternative is cheapest?",
+          "a": "Bolt.new and Lovable both start with free plans that let you publish, and paid tiers begin at $25 per month. Bubble requires $39 per month before you can go live."
+        },
+        {
+          "q": "Can I move a Bubble app to another platform?",
+          "a": "Not automatically. Bubble does not export its app logic; you would rebuild in the new tool, so treat the choice as long-term."
+        }
+      ]
+    },
+    {
+      "slug": "capcut-alternatives",
+      "target": "capcut",
+      "title": "CapCut Alternatives for Short-Form Video (2026)",
+      "intro": "CapCut's free tier is hard to beat, but its AI features are credit-metered, some capabilities vary by country, and its affiliate program only pays on subscribers from four countries. The alternatives below are better at specific jobs: editing spoken-word video, producing clip volume, and putting a presenter on screen without a camera.",
+      "why": "Most founders do not need a different editor so much as a different workflow. If you record long video, the bottleneck is clipping. If you record talking heads, it is editing by transcript. If you cannot be on camera, it is generation. Match the tool to the bottleneck rather than switching editors for its own sake.",
+      "picks": [
+        "descript",
+        "opus-clip",
+        "heygen"
+      ],
+      "also_consider": [
+        {
+          "name": "InVideo AI",
+          "note": "Prompt-to-video with stock footage and voice-over; faster for faceless channels."
+        },
+        {
+          "name": "VEED",
+          "note": "Browser editor with strong caption and translation features."
+        },
+        {
+          "name": "Adobe Premiere Pro",
+          "note": "Professional timeline editing with AI text-based tools; higher cost and learning curve."
+        }
+      ],
+      "verdict": "Keep CapCut for fast, free cutting. Add Opus Clip if you already record long sessions, Descript if your content is spoken and needs precision, and HeyGen only if a presenter is required and you cannot film.",
+      "faq": [
+        {
+          "q": "Is there a free CapCut alternative?",
+          "a": "Descript's free plan includes 60 media minutes a month, and DaVinci Resolve is free and far more capable if you can invest learning time. For quick social edits, CapCut's own free tier remains the easiest."
+        },
+        {
+          "q": "Why do creators switch from CapCut?",
+          "a": "Usually for AI credit costs, country-specific feature limits, or privacy concerns about cloud processing. Professionals also switch for frame-level control that mobile-first editors do not offer."
+        },
+        {
+          "q": "Can CapCut clips be used commercially?",
+          "a": "Your own footage, yes. Built-in music, stock, and templates carry their own licences, so check each asset before using a video in paid ads or client work."
+        }
+      ]
+    },
+    {
+      "slug": "hubspot-alternatives",
+      "target": "hubspot",
+      "title": "HubSpot Alternatives for One-Person Businesses (2026)",
+      "intro": "HubSpot's free CRM is excellent, and its paid tiers are priced for companies with a sales team: around $90-100 per seat at Professional, plus a $1,500 onboarding fee. A solo founder usually needs a database, a way to find buyers, and a way to answer them, which can be assembled for less.",
+      "why": "The reason to leave HubSpot is rarely the free tier. It is the jump from Starter to Professional, contact-based pricing, and paying for hubs whose features you do not use. The alternatives here split CRM, prospecting, and support so you only buy the part you need.",
+      "picks": [
+        "apollo-io",
+        "tidio",
+        "intercom"
+      ],
+      "also_consider": [
+        {
+          "name": "Pipedrive",
+          "note": "Sales-first CRM with a simpler pipeline UI and lower per-seat pricing."
+        },
+        {
+          "name": "Zoho CRM",
+          "note": "Cheapest full CRM per seat, with a large but uneven app suite."
+        },
+        {
+          "name": "Attio",
+          "note": "Modern, data-flexible CRM popular with small startups."
+        }
+      ],
+      "verdict": "Apollo plus Tidio covers prospecting and support for less than HubSpot Starter plus one add-on. Stay with HubSpot if you want one vendor, will hire soon, and value the free CRM as your system of record.",
+      "faq": [
+        {
+          "q": "Is HubSpot's free CRM enough on its own?",
+          "a": "For contact and deal tracking, yes: two users, 1,000 contacts, and a full pipeline with no time limit. It does not include sequences, advanced automation, or reporting, which is where paid plans and alternatives come in."
+        },
+        {
+          "q": "What is the cheapest HubSpot alternative?",
+          "a": "Zoho CRM's Standard tier is usually the cheapest full CRM per seat, and Apollo's free plan covers light prospecting. HubSpot's own free tier remains the best free starting point."
+        },
+        {
+          "q": "Do I need both a CRM and a support tool?",
+          "a": "Early on, one shared inbox plus a CRM is enough. Add Tidio or Intercom when website chat becomes a real conversion channel, not before."
+        }
+      ]
+    },
+    {
+      "slug": "otter-alternatives",
+      "target": "otter-ai",
+      "title": "Otter.ai Alternatives: Better Meeting Notes (2026)",
+      "intro": "Otter is reliable and widely integrated, but its free plan caps you at 300 minutes and three lifetime file imports, and its bot visibly joins calls. The alternatives here differ on the two things founders care about most: note quality and whether participants see a recorder.",
+      "why": "Accuracy in your actual meetings matters more than any feature list. Test one real call with each tool before committing: accents, cross-talk, and mixed Korean-English speech separate these products quickly.",
+      "picks": [
+        "granola",
+        "notebooklm",
+        "descript"
+      ],
+      "also_consider": [
+        {
+          "name": "Fireflies.ai",
+          "note": "Bot-based meeting capture with strong CRM sync and a free tier."
+        },
+        {
+          "name": "Fathom",
+          "note": "Free individual plan with instant summaries and CRM push."
+        },
+        {
+          "name": "tl;dv",
+          "note": "Recording and timestamped notes for Zoom and Meet, with a generous free plan."
+        }
+      ],
+      "verdict": "Granola is the best note quality if you take notes yourself and dislike bots. Otter remains the better archive if you need long searchable history across hundreds of calls. For pure research, NotebookLM does a different job and does it free.",
+      "faq": [
+        {
+          "q": "What is the best free Otter alternative?",
+          "a": "Granola's Basic plan has no bot and strong notes but keeps limited history; Fathom and tl;dv offer generous free meeting capture. NotebookLM is free and better for analysing documents than live meetings."
+        },
+        {
+          "q": "Which meeting notes tool works without a bot in the call?",
+          "a": "Granola captures your device audio, so no participant sees a recorder. Otter, Fireflies, and Fathom typically join as a visible participant, which some clients dislike."
+        },
+        {
+          "q": "Do these tools handle Korean meetings?",
+          "a": "Variably. Granola and Otter support multiple languages but accuracy drops in mixed-language conversation and with heavy accents. Test with a real recording before relying on transcripts for client records."
+        }
+      ]
+    }
+  ]
+}
