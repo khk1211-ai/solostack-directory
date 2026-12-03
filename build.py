@@ -164,6 +164,60 @@ def score_text(tool: dict) -> str:
 
 
 # --------------------------------------------------------------------------
+# The site's own playbook (lead magnet)
+# --------------------------------------------------------------------------
+
+
+def lead_magnet() -> dict:
+    return META.get("lead_magnet") or {}
+
+
+def lm_links(lm: dict) -> tuple[str, str]:
+    free = esc(lm["free_url"])
+    paid = esc(lm["paid_url"])
+    return free, paid
+
+
+def lm_banner() -> str:
+    """Full-width CTA used on the homepage, between the featured picks and the tools."""
+    lm = lead_magnet()
+    if not lm:
+        return ""
+    free, paid = lm_links(lm)
+    return f"""<section class="section" id="playbook">
+  <div class="wrap">
+    <div class="lm-banner">
+      <div>
+        <span class="badge badge-free">{esc(lm['badge'])}</span>
+        <h2>{esc(lm['title'])}</h2>
+        <p>{esc(lm['summary'])}</p>
+        <p class="lm-note">{esc(lm['note'])}</p>
+      </div>
+      <div class="lm-actions">
+        <a class="btn btn-primary" href="{free}" rel="noopener" target="_blank">{esc(lm['free_cta'])} &rarr;</a>
+        <a class="btn" href="{paid}" rel="noopener" target="_blank">{esc(lm['paid_cta'])} &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>"""
+
+
+def lm_panel(page: str) -> str:
+    """Compact CTA for the sidebar of tool and comparison pages."""
+    lm = lead_magnet()
+    if not lm:
+        return ""
+    free, paid = lm_links(lm)
+    return f"""<div class="panel lm-panel">
+        <span class="badge badge-free">{esc(lm['badge'])}</span>
+        <h2>{esc(lm['panel_title'])}</h2>
+        <p>{esc(lm['panel_summary'])}</p>
+        <a class="btn btn-primary" href="{free}" rel="noopener" target="_blank">{esc(lm['free_cta'])} &rarr;</a>
+        <a class="lm-paid" href="{paid}" rel="noopener" target="_blank">{esc(lm['paid_cta'])} &rarr;</a>
+      </div>"""
+
+
+# --------------------------------------------------------------------------
 # Layout components
 # --------------------------------------------------------------------------
 
@@ -278,6 +332,7 @@ def footer(page: str) -> str:
         <ul>
           <li><a href="{href('about.html', page)}">About &amp; method</a></li>
           <li><a href="{href('submit.html', page)}">Get listed ($99/mo)</a></li>
+          <li><a href="{href('index.html#playbook', page)}">Free playbook sample</a></li>
           <li><a href="{href('disclosure.html', page)}">Affiliate disclosure</a></li>
           <li><a href="{href('privacy.html', page)}">Privacy</a></li>
           <li><a href="{href('sitemap.xml', page)}">Sitemap</a></li>
@@ -596,6 +651,8 @@ def build_home() -> str:
     {featured_block}
   </div>
 </section>
+
+{lm_banner()}
 
 <section class="section" id="tools">
   <div class="wrap">
@@ -924,6 +981,7 @@ def build_tool(tool: dict) -> str:
     </article>
 
     <aside class="sidebar" aria-label="Quick facts">
+      {lm_panel(page)}
       <div class="panel">
         <h2>Quick facts</h2>
         <dl>
@@ -1238,6 +1296,8 @@ def build_disclosure() -> str:
     <p>Where a tool has no affiliate program, we still link to it. Coverage is decided by whether the tool belongs in the directory, not by whether it pays.</p>
     <h2>Sponsored listings</h2>
     <p>One homepage slot and category priority placement are sold at $99 per month. Sponsored items carry a “Sponsored” label and are visually separated from editorial picks. Sponsors do not see pages before publication, cannot edit a verdict, and cannot buy a score.</p>
+    <h2>Our own guide</h2>
+    <p>SoloStack also publishes its own playbook, <em>The 24-Hour AI Content Engine</em>, and gives away a free four-page sample. It is not a directory listing and it is not scored. It never changes the ranking or the score of a tool, it is always labeled as an editorial product where this site promotes it, and the site earns the sale directly rather than through a commission.</p>
     <h2>Current affiliate status by tool</h2>
     <div class="table-wrap">
       <table>
@@ -1406,6 +1466,14 @@ def build_llms() -> str:
     lines += ["", "## Comparisons"]
     for alt in ALT_PAGES:
         lines.append(f"- [{alt['title']}]({BASE_URL}/alternatives/{alt['slug']}.html)")
+    lm = lead_magnet()
+    if lm:
+        lines += [
+            "",
+            "## Guides (published by this site)",
+            f"- [{lm['badge']}: The 5-Minute Viral Hook]({lm['free_url']})",
+            f"- [The 24-Hour AI Content Engine, 45-page playbook, $19]({lm['paid_url']})",
+        ]
     lines += [
         "",
         "## Site",

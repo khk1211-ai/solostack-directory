@@ -11,3 +11,6 @@ __pycache__/
 # OS / editor noise
 .DS_Store
 Thumbs.db
+
+# QA captures for this release.
+qa/
