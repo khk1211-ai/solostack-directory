@@ -159,6 +159,13 @@ def affiliate_label(tool: dict) -> str:
     }.get(status, status.title())
 
 
+def affiliate_detail(tool: dict) -> str:
+    aff = tool["affiliate"]
+    detail = aff["details"]
+    note = aff.get("disclosure_note")
+    return f"{detail} {note}" if note else detail
+
+
 def score_text(tool: dict) -> str:
     return f'{tool["score"]:.1f}'
 
@@ -1277,7 +1284,7 @@ def build_disclosure() -> str:
     page = "disclosure.html"
     rows = "".join(
         f'<tr><td><a href="{href("tools/" + t["slug"] + ".html", page)}">{esc(t["name"])}</a></td>'
-        f"<td>{esc(affiliate_label(t))}</td><td>{esc(t['affiliate']['details'])}</td></tr>"
+        f"<td>{esc(affiliate_label(t))}</td><td>{esc(affiliate_detail(t))}</td></tr>"
         for t in TOOLS
     )
     body = f"""{head(page, f"Affiliate and sponsorship disclosure | {META['site_name']}", 'How SoloStack earns money: which tools have affiliate programs, what we earn, and how sponsored placements are labeled.', [breadcrumb_schema(page, [("Home", "index.html"), ("Disclosure", None)])])}

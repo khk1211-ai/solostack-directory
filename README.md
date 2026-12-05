@@ -101,6 +101,9 @@ Everything lives in `data/tools.json`.
   - optional `affiliate_link` — when you are approved for a program, put your
     tracking URL here and the "Visit" button switches to it with
     `rel="sponsored nofollow"`.
+  - optional `affiliate.disclosure_note` — one sentence rendered only in the
+    disclosure table, for cases where the program exists but this site does not
+    use a tracking code for it.
 - `alternatives_pages[]` — `slug`, `target` (tool slug), `title`, `intro`, `why`,
   `picks[]` (tool slugs), `also_consider[]`, `verdict`, `faq[]`.
 
@@ -135,6 +138,19 @@ were read from vendor pricing pages on **December 2, 2026**. Re-check the
 24 `source` URLs, update `plans`/`entry_price`/`price_note`, bump the date, and
 rebuild. Affiliate terms change just as often; `affiliate.details` carries the
 specifics and the disclosure page renders them automatically.
+
+## Affiliate link rules
+
+This site is fed by search engines, so a tracking code may only go on a tool
+whose partner terms allow search-referred visits.
+
+- **Opus Clip — no `affiliate_link` on this site.** Its partner rules count any
+  visit that came from Google or Bing (organic results included) as a violation,
+  so the Opus Clip code `?via=hyogwon` is used only on non-search channels (X,
+  Threads, Medium, YouTube descriptions) and never in `data/tools.json`. The
+  review page links to `https://www.opus.pro` as a plain link.
+- Make (`pc=hyogwonkim`) and other programs without that clause may be wired
+  here.
 
 ## Preview screenshots (optional)
 

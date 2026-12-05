@@ -882,7 +882,6 @@
       "category": "ai-video-shorts",
       "tagline": "Turn long recordings into ready-to-post clips",
       "website": "https://www.opus.pro",
-  "affiliate_link": "https://opus.pro/?via=hyogwon",
       "score": 4.4,
       "best_for": "Podcasters and webinar hosts who need clip volume",
       "summary": "Opus Clip cuts long videos into vertical shorts, adds captions, and scores each clip's virality. Free covers basic clipping with watermarks; Starter is $15/month and Pro $29/month. It is the fastest way to turn one recording into a week of posts.",
@@ -951,6 +950,7 @@
       "affiliate": {
         "status": "active",
         "details": "25% of subscription price for up to 12 months on Starter and Pro; annual plans pay 25% once; $20 minimum payout",
+        "disclosure_note": "SoloStack links to Opus Clip with a plain link, not with an affiliate code.",
         "program": "Rewardful",
         "url": "https://www.opus.pro/affiliate"
       },
@@ -1241,7 +1241,7 @@
       "category": "automation-workflows",
       "tagline": "Visual automation with the best price per step",
       "website": "https://www.make.com",
-  "affiliate_link": "https://www.make.com/en/register?pc=hyogwonkim",
+      "affiliate_link": "https://www.make.com/en/register?pc=hyogwonkim",
       "score": 4.4,
       "best_for": "Founders who want complex automations at low cost",
       "summary": "Make is a visual automation builder with routers, iterators, and error handling, priced per operation rather than per task. Free includes 1,000 credits a month; Core starts around $9-12/month billed yearly. It is the value choice once your workflows get complicated.",
