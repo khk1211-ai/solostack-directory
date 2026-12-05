@@ -161,9 +161,10 @@ def affiliate_label(tool: dict) -> str:
 
 def affiliate_detail(tool: dict) -> str:
     aff = tool["affiliate"]
-    detail = aff["details"]
     note = aff.get("disclosure_note")
-    return f"{detail} {note}" if note else detail
+    if not note:
+        return aff["details"]
+    return f"{aff['details'].rstrip(' .')}. {note}"
 
 
 def score_text(tool: dict) -> str:
