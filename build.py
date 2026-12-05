@@ -1293,6 +1293,7 @@ def build_disclosure() -> str:
   <div class="page-body">
     <h2>Affiliate links</h2>
     <p>Some outbound links on this site are affiliate links. If you click one and subscribe, the vendor may pay us a commission. You pay the same price either way, and the commission does not change the price, the score, or whether a tool is listed.</p>
+    <p>Following a partner link can set a third-party cookie on the vendor's side, so that the vendor can attribute the signup to this site. Those cookies are set by the vendor, not by SoloStack, and you can refuse or delete them in your browser settings at any time; nothing on this site depends on them.</p>
     <p>Where a tool has no affiliate program, we still link to it. Coverage is decided by whether the tool belongs in the directory, not by whether it pays.</p>
     <h2>Sponsored listings</h2>
     <p>One homepage slot and category priority placement are sold at $99 per month. Sponsored items carry a “Sponsored” label and are visually separated from editorial picks. Sponsors do not see pages before publication, cannot edit a verdict, and cannot buy a score.</p>
@@ -1340,6 +1341,7 @@ def build_privacy() -> str:
     <p>The site is served as static files by GitHub Pages. GitHub may log IP addresses and request metadata as part of operating the service; that data is governed by GitHub's privacy statement, not by us.</p>
     <h2>Outbound links</h2>
     <p>Links to vendor sites may be affiliate links. Once you leave this site, the vendor's privacy policy and cookies apply. We do not receive personal data about you from those vendors beyond aggregate commission reports.</p>
+    <p>Some partner links — Make among them — may set third-party cookies when you follow them so the vendor can credit a signup to this site. Those cookies belong to the vendor, not to SoloStack, and you can refuse or delete them in your browser settings; blocking them does not change the price you see or the site's own behaviour.</p>
     <h2>Contact</h2>
     <p>Privacy questions: <a href="mailto:{esc(META['contact_email'])}">{esc(META['contact_email'])}</a>. Last updated {esc(META['last_updated'])}.</p>
   </div>
