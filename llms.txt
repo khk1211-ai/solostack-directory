@@ -1,0 +1,60 @@
+# SoloStack
+
+> Independent comparisons of 24 AI and no-code tools for solo founders, with real 2026 pricing, free-tier limits, pros and cons, and cheaper alternatives.
+
+Independent directory. Prices checked by hand, last sweep December 2, 2026.
+
+## Categories
+- [AI App Builders](https://khk1211-ai.github.io/solostack-directory/categories/ai-app-builders.html): Prompt-to-app platforms that let a solo founder ship a real web app, internal tool, or MVP without hiring a developer.
+- [AI Marketing & SEO](https://khk1211-ai.github.io/solostack-directory/categories/ai-marketing-seo.html): Writing, optimization, and search-intelligence tools that produce content and measure whether it ranks, including in AI search.
+- [AI Video & Shorts](https://khk1211-ai.github.io/solostack-directory/categories/ai-video-shorts.html): Editors, clipping engines, and AI presenters for producing short-form video at a publishing cadence a single person can sustain.
+- [Automation & Workflows](https://khk1211-ai.github.io/solostack-directory/categories/automation-workflows.html): Visual automation and AI-agent platforms that connect the apps a one-person business already uses.
+- [Knowledge & Docs](https://khk1211-ai.github.io/solostack-directory/categories/knowledge-docs.html): Notes, research, and meeting-memory tools that keep what a one-person company learns from disappearing.
+- [Sales & Support](https://khk1211-ai.github.io/solostack-directory/categories/sales-support.html): CRM, prospecting, and customer-conversation tools sized for a company where the founder is still the sales team.
+
+## Tools
+- [Lovable](https://khk1211-ai.github.io/solostack-directory/tools/lovable.html): Prompt to full-stack app, live in minutes. From $25/mo; free tier: yes.
+- [Bolt.new](https://khk1211-ai.github.io/solostack-directory/tools/bolt-new.html): Full-stack apps in the browser, no setup. From $25/mo; free tier: yes.
+- [v0 by Vercel](https://khk1211-ai.github.io/solostack-directory/tools/v0.html): React UI generation that ships to Vercel. From $30/mo; free tier: yes.
+- [Bubble](https://khk1211-ai.github.io/solostack-directory/tools/bubble.html): No-code apps with real logic and a database. From $39/mo; free tier: yes.
+- [Jasper](https://khk1211-ai.github.io/solostack-directory/tools/jasper.html): On-brand AI writing for marketing teams. From $59/mo; free tier: no.
+- [Surfer SEO](https://khk1211-ai.github.io/solostack-directory/tools/surfer-seo.html): Write and optimize content that ranks. From $49/mo; free tier: no.
+- [Ahrefs](https://khk1211-ai.github.io/solostack-directory/tools/ahrefs.html): The backlink and search data benchmark. From $129/mo; free tier: no.
+- [Semrush](https://khk1211-ai.github.io/solostack-directory/tools/semrush.html): All-in-one SEO and AI search visibility. From $139/mo; free tier: yes.
+- [CapCut](https://khk1211-ai.github.io/solostack-directory/tools/capcut.html): Free video editing with a capable Pro tier. From $19.99/mo; free tier: yes.
+- [Opus Clip](https://khk1211-ai.github.io/solostack-directory/tools/opus-clip.html): Turn long recordings into ready-to-post clips. From $15/mo; free tier: yes.
+- [HeyGen](https://khk1211-ai.github.io/solostack-directory/tools/heygen.html): AI presenters and video translation. From $29/mo; free tier: yes.
+- [Descript](https://khk1211-ai.github.io/solostack-directory/tools/descript.html): Edit video by editing the transcript. From $16/mo; free tier: yes.
+- [Zapier](https://khk1211-ai.github.io/solostack-directory/tools/zapier.html): Connect 8,000+ apps without code. From $19.99/mo; free tier: yes.
+- [Make](https://khk1211-ai.github.io/solostack-directory/tools/make.html): Visual automation with the best price per step. From $9/mo; free tier: yes.
+- [n8n](https://khk1211-ai.github.io/solostack-directory/tools/n8n.html): Self-hosted automation you actually own. From €20/mo; free tier: yes.
+- [Lindy](https://khk1211-ai.github.io/solostack-directory/tools/lindy.html): An AI teammate for inbox and meetings. From $29.99/mo; free tier: yes.
+- [Notion](https://khk1211-ai.github.io/solostack-directory/tools/notion.html): Docs, databases, and a wiki in one place. From $10/seat/mo; free tier: yes.
+- [NotebookLM](https://khk1211-ai.github.io/solostack-directory/tools/notebooklm.html): Research answers grounded in your own sources. From Free; free tier: yes.
+- [Otter.ai](https://khk1211-ai.github.io/solostack-directory/tools/otter-ai.html): Meeting transcripts and AI meeting search. From $16.99/mo; free tier: yes.
+- [Granola](https://khk1211-ai.github.io/solostack-directory/tools/granola.html): Meeting notes that combine AI with your own words. From $14/user/mo; free tier: yes.
+- [HubSpot](https://khk1211-ai.github.io/solostack-directory/tools/hubspot.html): A free CRM that grows with you. From $20/seat/mo; free tier: yes.
+- [Apollo.io](https://khk1211-ai.github.io/solostack-directory/tools/apollo-io.html): Contact data and outbound sequences in one. From $49/seat/mo; free tier: yes.
+- [Tidio](https://khk1211-ai.github.io/solostack-directory/tools/tidio.html): Live chat and AI support for small stores. From $29/mo; free tier: yes.
+- [Intercom](https://khk1211-ai.github.io/solostack-directory/tools/intercom.html): Support at scale with an AI agent that resolves tickets. From $29/seat/mo; free tier: no.
+
+## Comparisons
+- [Notion Alternatives for Solo Founders (2026)](https://khk1211-ai.github.io/solostack-directory/alternatives/notion-alternatives.html)
+- [Zapier Alternatives: Cheaper Automation for Solo Founders (2026)](https://khk1211-ai.github.io/solostack-directory/alternatives/zapier-alternatives.html)
+- [Make Alternatives for Solo Founders (2026)](https://khk1211-ai.github.io/solostack-directory/alternatives/make-alternatives.html)
+- [Jasper Alternatives: AI Writing That Fits a Solo Budget (2026)](https://khk1211-ai.github.io/solostack-directory/alternatives/jasper-alternatives.html)
+- [Ahrefs Alternatives: SEO Tools Worth Paying For (2026)](https://khk1211-ai.github.io/solostack-directory/alternatives/ahrefs-alternatives.html)
+- [Lovable Alternatives: Best AI App Builders Compared (2026)](https://khk1211-ai.github.io/solostack-directory/alternatives/lovable-alternatives.html)
+- [Bubble Alternatives: Faster, Cheaper No-Code App Builders (2026)](https://khk1211-ai.github.io/solostack-directory/alternatives/bubble-alternatives.html)
+- [CapCut Alternatives for Short-Form Video (2026)](https://khk1211-ai.github.io/solostack-directory/alternatives/capcut-alternatives.html)
+- [HubSpot Alternatives for One-Person Businesses (2026)](https://khk1211-ai.github.io/solostack-directory/alternatives/hubspot-alternatives.html)
+- [Otter.ai Alternatives: Better Meeting Notes (2026)](https://khk1211-ai.github.io/solostack-directory/alternatives/otter-alternatives.html)
+
+## Guides (published by this site)
+- [Free 4-page PDF: The 5-Minute Viral Hook](https://khakra2.gumroad.com/l/viral-hook-free-sample?ref=solostack&utm_source=solostack&utm_medium=banner&utm_campaign=ebook_launch)
+- [The 24-Hour AI Content Engine, 45-page playbook, $19](https://khakra2.gumroad.com/l/ai-content-engine-playbook/FIRST20?ref=solostack&utm_source=solostack&utm_medium=banner&utm_campaign=ebook_launch)
+
+## Site
+- [About and method](https://khk1211-ai.github.io/solostack-directory/about.html)
+- [Affiliate disclosure](https://khk1211-ai.github.io/solostack-directory/disclosure.html)
+- [Get listed](https://khk1211-ai.github.io/solostack-directory/submit.html)

@@ -1,0 +1,24 @@
+# robots.txt for SoloStack
+User-agent: *
+Allow: /
+
+# Search crawlers (including AI search surfaces) are welcome.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://khk1211-ai.github.io/solostack-directory/sitemap.xml
