@@ -620,7 +620,7 @@
       "free_tier": false,
       "free_tier_detail": "No full free account. Free Webmaster Tools and free keyword tools cover a limited set of checks and a small site audit.",
       "entry_price": "$129/mo",
-      "price_note": "Lite $129/month, Standard $249/month, Advanced $449/month when billed yearly (save up to 17%). No affiliate program.",
+      "price_note": "Lite $129/month, Standard $249/month, Advanced $449/month when billed yearly (save up to 17%). API and MCP access start at Advanced.",
       "plans": [
         {
           "name": "Lite",
@@ -662,7 +662,7 @@
         "Audit and rank tracking cover the whole workflow"
       ],
       "cons": [
-        "No free plan and no affiliate program",
+        "No full free account — free Webmaster Tools stop at a small site audit",
         "Credit system constrains heavy research",
         "Expensive for a pre-revenue founder",
         "Dense interface with a real learning curve"
@@ -1024,7 +1024,7 @@
       ],
       "cons": [
         "Credits limit output volume",
-        "Affiliate program is creators-only, 5K+ followers, no blog/SEO",
+        "Free plan gives three watermarked clips of one minute a month",
         "Overdone use of avatars can hurt trust",
         "Enterprise features priced separately"
       ],
@@ -1203,7 +1203,7 @@
       "cons": [
         "Task pricing punishes loops and high volume",
         "Free plan allows only two-step Zaps",
-        "No public commission rate; referral rewards are fixed amounts",
+        "Polling runs every 15 minutes on free, so time-sensitive alerts land late",
         "Premium apps need a paid plan"
       ],
       "alternatives": [
@@ -1560,7 +1560,7 @@
         "Easy to over-build and slow down",
         "AI is gated to Business",
         "Mobile app lags the desktop experience",
-        "Affiliate program is closed to new partners"
+        "Free plan stops at 5MB uploads and a limited block history"
       ],
       "alternatives": [
         "notebooklm",
@@ -1741,7 +1741,7 @@
         "300-minute free cap and 3 lifetime imports",
         "Accuracy drops with accents and cross-talk",
         "Bot must join the call unless you record locally",
-        "No open affiliate rate, only a partner application"
+        "Free calls are cut at 30 minutes, and Pro only lifts that to 90"
       ],
       "alternatives": [
         "granola",
@@ -2187,7 +2187,7 @@
         "No free plan",
         "Seat plus outcome pricing adds up",
         "Overkill before you have support volume",
-        "No open affiliate program"
+        "The workflow builder starts at Advanced, $85 per seat"
       ],
       "alternatives": [
         "tidio",
@@ -2389,7 +2389,7 @@
       "target": "ahrefs",
       "title": "Ahrefs Alternatives: SEO Tools Worth Paying For (2026)",
       "intro": "Ahrefs has the best backlink data and no free account, and its Lite plan starts at $129 per month. For a solo founder, that is a lot of money for reports you may open twice a week. The alternatives here cover the two realistic substitutions: a broader platform with a lower entry point, and a content-production tool that includes the tracking you actually use.",
-      "why": "Ahrefs' price is justified when link data drives decisions, such as competitive analysis or digital PR. If your work is publishing articles and checking whether they rank, you are paying for a dataset you do not fully use. It also has no affiliate program, so directory sites and reviewers earn nothing from recommending it.",
+      "why": "Ahrefs' price is justified when link data drives decisions, such as competitive analysis or digital PR. If your work is publishing articles and checking whether they rank, you are paying for a dataset you do not fully use. Lite also holds you to one user, five projects, and six months of history, so the depth that justifies the price starts at Standard, $249.",
       "picks": [
         "semrush",
         "surfer-seo",
