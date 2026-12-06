@@ -136,6 +136,25 @@ def pages_for_tool(slug: str) -> list[dict]:
     return [p for p in ALT_PAGES if p["target"] == slug]
 
 
+MONTH_NAMES = [
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December",
+]
+
+
+def pretty_date(iso: str) -> str:
+    year, month, day = iso.split("-")
+    return f"{MONTH_NAMES[int(month) - 1]} {int(day)}, {year}"
+
+
+def checked_date(tool: dict) -> str:
+    """The date this tool's own prices were checked, if it differs from the sweep."""
+    verified = tool.get("verified")
+    if not verified:
+        return META["price_checked"]
+    return pretty_date(verified)
+
+
 def price_label(tool: dict) -> str:
     price = tool.get("entry_price") or ""
     if price in ("", "$0"):
@@ -433,7 +452,7 @@ def pricing_table(tool: dict) -> str:
         )
     return f"""<div class="table-wrap">
 <table>
-<caption>{esc(tool['name'])} plans and prices, checked {esc(META['price_checked'])}. Prices exclude tax.</caption>
+<caption>{esc(tool['name'])} plans and prices, checked {esc(checked_date(tool))}. Prices exclude tax.</caption>
 <thead><tr><th scope="col">Plan</th><th scope="col">Price</th><th scope="col">What you get</th></tr></thead>
 <tbody>{''.join(rows)}</tbody>
 </table>
@@ -615,7 +634,7 @@ def build_home() -> str:
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-copy">
-        <span class="eyebrow">Updated {esc(META['price_checked'])} · {len(TOOLS)} tools</span>
+        <span class="eyebrow">Updated {esc(pretty_date(META['last_updated']))} · {len(TOOLS)} tools</span>
         <h1>The AI and no-code stack for a <span class="nowrap">one-person</span> business</h1>
         <p class="lede">Every tool a solo founder needs to build, market, sell, and run the business — compared on real 2026 pricing, free-tier limits, and what actually breaks at scale. No sign-up, no sponsored rankings.</p>
         <div class="search-block">
@@ -869,7 +888,7 @@ def build_tool(tool: dict) -> str:
         },
         {
             "q": f"How much does {tool['name']} cost?",
-            "a": f"{tool['price_note']} Prices were checked on {META['price_checked']} and exclude tax.",
+            "a": f"{tool['price_note']} Prices were checked on {checked_date(tool)} and exclude tax.",
         },
         {
             "q": f"What are the best {tool['name']} alternatives?",
@@ -912,12 +931,21 @@ def build_tool(tool: dict) -> str:
     ]
 
     title = page_title(f"{tool['name']} Review 2026: Pricing & Alternatives")
-    description = f"{tool['name']} pricing and free-plan limits for solo founders, with pros, cons, and alternatives. Entry price {price_label(tool)}, checked {META['price_checked']}."
+    description = f"{tool['name']} pricing and free-plan limits for solo founders, with pros, cons, and alternatives. Entry price {price_label(tool)}, checked {checked_date(tool)}."
 
-    affiliate_note = (
-        f'<p class="fine">Affiliate program: {esc(affiliate_label(tool))}. '
-        f'<a href="{href("disclosure.html", page)}">How we handle links</a>.</p>'
-    )
+    if tool.get("affiliate_link"):
+        affiliate_note = (
+            '<p class="fine">This is an affiliate link: we may earn a commission if you subscribe '
+            'through it, at no extra cost to you. It does not change the score. '
+            f'<a href="{href("disclosure.html", page)}">How we handle links</a>.</p>'
+        )
+    else:
+        affiliate_note = (
+            f'<p class="fine">Affiliate program: {esc(affiliate_label(tool))}. '
+            f'<a href="{href("disclosure.html", page)}">How we handle links</a>.</p>'
+        )
+    if tool.get("affiliate_attribution"):
+        affiliate_note += f'<p class="fine">{esc(tool["affiliate_attribution"])}</p>'
 
     body = f"""{head(page, title, description, jsonld)}
 {header(page)}
@@ -949,7 +977,7 @@ def build_tool(tool: dict) -> str:
       <p>{esc(tool['price_note'])}</p>
       <div class="table-wrap">
         <table>
-          <caption>Plans and prices checked {esc(META['price_checked'])}. USD, excluding tax.</caption>
+          <caption>Plans and prices checked {esc(checked_date(tool))}. USD, excluding tax.</caption>
           <thead><tr><th scope="col">Plan</th><th scope="col">Price</th><th scope="col">Included</th></tr></thead>
           <tbody>{plan_rows}</tbody>
         </table>
@@ -1243,8 +1271,8 @@ def build_about() -> str:
             "a": "Two ways: affiliate commissions when a reader subscribes through a link, and sponsored listings at $99 per month. Both are disclosed, sponsored placements are labeled, and neither changes an editorial score.",
         },
         {
-            "q": "Why only 24 tools?",
-            "a": "Because a directory that lists everything is a search engine. These 24 cover the jobs a one-person business actually does — build, market, record, automate, remember, sell — and each one is reviewed rather than scraped.",
+            "q": f"Why only {len(TOOLS)} tools?",
+            "a": f"Because a directory that lists everything is a search engine. These {len(TOOLS)} cover the jobs a one-person business actually does — build, market, record, automate, remember, sell — and each one is reviewed rather than scraped.",
         },
     ]
     jsonld = [

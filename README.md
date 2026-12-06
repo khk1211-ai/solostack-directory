@@ -1,7 +1,7 @@
 # SoloStack Directory
 
 A static, programmatic-SEO directory of AI and no-code tools for solo founders:
-24 tool reviews, 10 "alternatives" comparison pages, 6 category pages, and an
+26 tool reviews, 11 "alternatives" comparison pages, 6 category pages, and an
 editorial home page. Built to be hosted free on GitHub Pages.
 
 ```
@@ -134,8 +134,9 @@ visible until then, which is also the sales asset.
 ## Prices
 
 `meta.price_checked` is printed on every pricing table and in the footer. Prices
-were read from vendor pricing pages on **December 2, 2026**. Re-check the
-24 `source` URLs, update `plans`/`entry_price`/`price_note`, bump the date, and
+were read from vendor pricing pages on **December 2, 2026**, with per-tool
+`verified` dates printed where a listing was checked later (ElevenLabs and Murf,
+December 6, 2026). Re-check the 26 `source` URLs, update `plans`/`entry_price`/`price_note`, bump the date, and
 rebuild. Affiliate terms change just as often; `affiliate.details` carries the
 specifics and the disclosure page renders them automatically.
 
