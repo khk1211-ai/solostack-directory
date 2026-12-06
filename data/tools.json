@@ -1229,7 +1229,7 @@
         "Murf AI",
         "PlayHT",
         "Google Cloud TTS",
-        "a human voice actor"
+        "WellSaid Labs"
       ],
       "affiliate": {
         "status": "active",
@@ -1240,10 +1240,6 @@
       },
       "affiliate_attribution": "ElevenLabs and the ElevenLabs logo are trademarks of ElevenLabs, Inc. SoloStack is an independent participant in the ElevenLabs affiliate program and is not endorsed by ElevenLabs beyond that program.",
       "faq": [
-        {
-          "q": "Is ElevenLabs free?",
-          "a": "There is a free plan with 10,000 credits a month, about ten minutes of speech, and no card is required. Paid plans start at $6 for 30,000 credits and $22 for 121,000."
-        },
         {
           "q": "How many short videos will 121,000 characters cover?",
           "a": "A one-minute script runs about 900 characters, so Creator's 121,000 credits cover roughly 130 narrated shorts a month, or about two hours of finished narration."
@@ -1326,7 +1322,7 @@
         "ElevenLabs",
         "PlayHT",
         "WellSaid Labs",
-        "a human voice actor"
+        "Speechify"
       ],
       "affiliate": {
         "status": "active",
@@ -1336,10 +1332,6 @@
         "disclosure_note": ""
       },
       "faq": [
-        {
-          "q": "Is Murf free?",
-          "a": "The free plan includes 10 minutes of voice generation, 10 projects and one editor, with no card, but downloads and commercial use require a paid plan. The 10 minutes do not renew."
-        },
         {
           "q": "How much script is two hours of voice generation?",
           "a": "At a normal narration pace of about 150 words a minute, two hours is roughly 18,000 words of script, and Business's eight hours a month is about 72,000 words."

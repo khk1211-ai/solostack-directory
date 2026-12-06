@@ -1005,7 +1005,7 @@ def build_tool(tool: dict) -> str:
 
       <h2>{esc(tool['name'])} alternatives</h2>
       <p>The closest alternatives in this directory, compared on price and fit:</p>
-      {comparison_table(alts, page, f"{tool['name']} vs the closest alternatives, {META['price_checked']}")}
+      {comparison_table(alts, page, f"{tool['name']} vs the closest alternatives, {checked_date(tool)}")}
       <ul class="inline-list">{cat_links}</ul>
       {alt_page_links}
 
