@@ -1566,6 +1566,11 @@ def build() -> list[str]:
     write("llms.txt", build_llms())
     write(".nojekyll", "")
 
+    # Search-engine ownership verification files (Google Search Console, Bing, …).
+    # They sit in the repo root so every build keeps serving them at the site root.
+    for verify_file in sorted(ROOT.glob("google*.html")):
+        write(verify_file.name, verify_file.read_text(encoding="utf-8"))
+
     return sorted(pages)
 
 
@@ -1576,7 +1581,11 @@ def validate() -> tuple[list[str], list[str]]:
     """Return (errors, warnings)."""
     errors: list[str] = []
     warnings: list[str] = []
-    html_files = sorted(p for p in DIST.rglob("*.html"))
+    html_files = sorted(
+        p
+        for p in DIST.rglob("*.html")
+        if not (p.parent == DIST and re.fullmatch(r"google[\w-]*\.html", p.name))
+    )
     existing = {p.relative_to(DIST).as_posix() for p in DIST.rglob("*") if p.is_file()}
 
     inbound: dict[str, int] = {p.relative_to(DIST).as_posix(): 0 for p in html_files}
